@@ -587,28 +587,30 @@ footer .bar{height:4px;max-width:240px;margin:0 auto 18px;border-radius:4px;back
   html{scroll-behavior:auto}
 }
 </style>
+<style>
+.final-close{margin-top:48px}
+section[id]{scroll-margin-top:110px}
+.page-top{padding-top:8px}
+nav ul.jas li a.on{filter:saturate(1.15)}
+</style>
 </head>
 <body>
 <canvas id="glow" aria-hidden="true"></canvas>
 <canvas id="petals" aria-hidden="true"></canvas>
-
 <nav aria-label="التنقل الرئيسي">
   <div class="wrap">
-    <a class="brand" href="#home"><i></i>ملف الإنجاز الإلكتروني</a>
+    <a class="brand" href="index.html"><i></i>ملف الإنجاز الإلكتروني</a>
     <ul class="jas">
-      <li><a href="#intro"><span>المقدمة</span></a></li>
-      <li><a href="#cv"><span>السيرة</span></a></li>
-      <li><a href="#course"><span>النواتج</span></a></li>
-      <li><a href="#journey"><span>الرحلة</span></a></li>
-      <li><a href="#works"><span>الأعمال</span></a></li>
-      <li><a href="#practice"><span>الممارسة</span></a></li>
-      <li><a href="#reflection"><span>تأملاتي</span></a></li>
-      <li><a href="#thanks"><span>الامتنان</span></a></li>
-      <li><a href="#criteria"><span>الدليل</span></a></li>
+      <li><a href="intro.html"><span>المقدمة</span></a></li>
+      <li><a href="cv.html"><span>السيرة</span></a></li>
+      <li><a href="course.html"><span>النواتج</span></a></li>
+      <li><a href="works.html"><span>الأعمال</span></a></li>
+      <li><a href="practice.html"><span>الممارسة</span></a></li>
+      <li><a href="reflection.html"><span>تأملاتي</span></a></li>
+      <li><a href="criteria.html"><span>الدليل</span></a></li>
     </ul>
   </div>
 </nav>
-
 <header id="home" class="wrap hero">
   <div class="rise">
     <span class="chip">مقرر <b>تقن 813</b> · تقييم وتقويم التعلم</span>
@@ -624,25 +626,24 @@ footer .bar{height:4px;max-width:240px;margin:0 auto 18px;border-radius:4px;back
     <canvas class="pollen" id="pollen" aria-hidden="true"></canvas>
     <div class="bloom-glow" aria-hidden="true"></div>
     <a class="pt" href="#why" style="--i:0" data-t="المقطع التعريفي" data-d="الملف كله في أقل من دقيقة: الانتقائية والتأمل كما تحققا فيه."><span class="pt-in"><b>المقطع</b></span></a>
-    <a class="pt" href="#cv" style="--i:1" data-t="السيرة الذاتية" data-d="مسيرة من الميدان التربوي إلى رسم السياسات، وإسهامات في التقييم والتقويم."><span class="pt-in"><b>السيرة</b></span></a>
-    <a class="pt" href="#course" style="--i:2" data-t="نواتج تعلم المقرر" data-d="أربعة نواتج تعلم، ولكل ناتج شواهده في الملف."><span class="pt-in"><b>النواتج</b></span></a>
-    <a class="pt" href="#journey" style="--i:3" data-t="الرحلة" data-d="مسار إعداد الملف عبر الفصل، من طرح التكليف إلى الاختبار النهائي."><span class="pt-in"><b>الرحلة</b></span></a>
-    <a class="pt" href="#works" style="--i:4" data-t="نماذج الأعمال" data-d="اختبار تحصيلي حُكّم وجُرّب، ومشاركة في منتدى النقاش، وسلم تقدير تحليلي، بشواهدها."><span class="pt-in"><b>الأعمال</b></span></a>
-    <a class="pt" href="#reflection" style="--i:5" data-t="تأملاتي" data-d="تأمل لكل محاضرة من المحاضرات العشر، وتأمل في كل عمل، ثم التأمل الختامي."><span class="pt-in"><b>التأملات</b></span></a>
+    <a class="pt" href="cv.html" style="--i:1" data-t="السيرة الذاتية" data-d="مسيرة من الميدان التربوي إلى رسم السياسات، وإسهامات في التقييم والتقويم."><span class="pt-in"><b>السيرة</b></span></a>
+    <a class="pt" href="course.html" style="--i:2" data-t="نواتج تعلم المقرر" data-d="أربعة نواتج تعلم، ولكل ناتج شواهده في الملف."><span class="pt-in"><b>النواتج</b></span></a>
+    <a class="pt" href="practice.html" style="--i:3" data-t="أدلة الممارسة المهنية" data-d="التقييم الذاتي، وتقويم الأقران، والتغذية الراجعة، وتطوير الأداة قبل التعديل وبعده."><span class="pt-in"><b>الممارسة</b></span></a>
+    <a class="pt" href="works.html" style="--i:4" data-t="نماذج الأعمال" data-d="اختبار تحصيلي حُكّم وجُرّب، ومشاركة في منتدى النقاش، وسلم تقدير تحليلي، بشواهدها."><span class="pt-in"><b>الأعمال</b></span></a>
+    <a class="pt" href="reflection.html" style="--i:5" data-t="تأملاتي" data-d="تأمل لكل محاضرة من المحاضرات العشر، وتأمل في كل عمل، ثم التأمل الختامي."><span class="pt-in"><b>التأملات</b></span></a>
     <div class="bird" id="bird" aria-hidden="true"><i class="b-shadow"></i><div class="bird-flip" id="birdFlip"><div class="bird-body" id="birdBody"><img class="b-img" data-f="perch" src="img/bird-perch.png" alt="" draggable="false"><img class="b-img" data-f="up" src="img/bird-up.png" alt="" draggable="false"><img class="b-img" data-f="mid" src="img/bird-mid.png" alt="" draggable="false"><img class="b-img" data-f="flapdown" src="img/bird-flapdown.png" alt="" draggable="false"><img class="b-img" data-f="glide" src="img/bird-glide.png" alt="" draggable="false"><img class="b-img" data-f="headdown" src="img/bird-headdown.png" alt="" draggable="false"><img class="b-img" data-f="downcalm" src="img/bird-downcalm.png" alt="" draggable="false"><img class="b-img" data-f="lookup" src="img/bird-lookup.png" alt="" draggable="false"><img class="b-img" data-f="lookup2" src="img/bird-lookup2.png" alt="" draggable="false"><img class="b-img" data-f="lookback" src="img/bird-lookback.png" alt="" draggable="false"><img class="b-img" data-f="fluff" src="img/bird-fluff.png" alt="" draggable="false"><img class="b-img" data-f="wingup" src="img/bird-wingup.png" alt="" draggable="false"><img class="b-img" data-f="wingfront" src="img/bird-wingfront.png" alt="" draggable="false"><img class="b-img" data-f="chest" src="img/bird-chest.png" alt="" draggable="false"><img class="b-img" data-f="back" src="img/bird-back.png" alt="" draggable="false"></div></div></div>
     <div class="pistil" id="nucleus" aria-live="polite">
       <b id="nuT">ماذا ستجد في الملف؟</b>
-      <span id="nuD">مرّر المؤشر على أي بتلة لتعرف ما تقدمه، وانقر لتنتقل إليها.</span>
+      <span id="nuD">مرّري المؤشر على أي بتلة لتعرفي ما تقدمه، وانقري لتنتقلي إليها.</span>
     </div>
   </div>
 </header>
-
 <button class="sound" id="soundBtn" type="button" aria-pressed="false">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="x" d="M16 9l5 6M21 9l-5 6"/></svg>
   <span id="soundLbl">تشغيل أصوات الطبيعة</span>
 </button>
 
-<main>
+<main class="page-top">
 <section id="why" class="block why">
   <div class="wrap">
     <div class="glass vid-card">
@@ -660,874 +661,29 @@ footer .bar{height:4px;max-width:240px;margin:0 auto 18px;border-radius:4px;back
   </div>
 </section>
 
-<section id="intro" class="block">
+<section id="map" class="block">
   <div class="wrap">
     <div class="head">
-      <div><div class="no">01 · المقدمة</div><h2>مرحباً بكم في رحلتي</h2></div>
-      <p>يعرض هذا الملف ما اكتسبته في المقرر من معارف ومهارات، والشواهد التي تثبتها، وتأملاتي في أثرها على ممارستي المهنية.</p>
+      <div><div class="no">أقسام الملف</div><h2>اختاري القسم الذي تودين زيارته</h2></div>
+      <p>لكل قسم صفحته الخاصة، ويمكن التنقل بين الصفحات في أي وقت من البتلات أعلى الصفحة.</p>
     </div>
-    <div class="intro">
-      <article class="glass letter rise">
-        <p>أعمل أخصائي سياسات التعليم الخاص قبل الجامعي في وكالة التعليم الخاص بوزارة التعليم، بعد مسيرة امتدت في الطفولة المبكرة معلمةً ومدربةً ومشرفةً على مستوى الوزارة.</p>
-        <p>يرتبط مقرر تقييم وتقويم التعلم ارتباطاً مباشراً بطبيعة عملي؛ فمتابعة نواتج التعلم وجودة الأداء في المدارس الخاصة تقوم على فهم أدوات القياس، وتفسير نتائجها، وبناء القرار عليها.</p>
-        <p>أعددت هذا الملف ليكون سجلاً منتقىً لأفضل أعمالي في المقرر، يربط كل عمل بنواتج تعلم المقرر، ويكشف ما تعلمته منه، وما سأحمله معي إلى الميدان.</p>
-      </article>
-      <div class="aims">
-        <div class="glass aim rise d1">
-          <div class="ic bg-mint"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M14 3v5h5M8 13h8M8 17h5"/></svg></div>
-          <div><h3>التوثيق</h3><p>جمع شواهد التعلم في المقرر وتنظيمها في مكان واحد يسهل الرجوع إليه.</p></div>
-        </div>
-        <div class="glass aim rise d2">
-          <div class="ic bg-lilac"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.5 8.5l7 7M18 6h-4M6 18v-4"/></svg></div>
-          <div><h3>الربط</h3><p>ربط كل عمل بالمفاهيم والنماذج التي تمت مناقشتها وبنواتج تعلم المقرر.</p></div>
-        </div>
-        <div class="glass aim rise d3">
-          <div class="ic bg-peach"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-3.5 10.9V17h7v-3.1A6 6 0 0 0 12 3z"/><path d="M9.5 21h5"/></svg></div>
-          <div><h3>التأمل</h3><p>مراجعة التجربة بعين ناقدة، وتحديد نقاط القوة وجوانب التطوير.</p></div>
-        </div>
-      </div>
+    <div class="criteria">
+      <a class="glass crit" href="intro.html"><span class="k">01</span><h3>المقدمة</h3><p>من أنا، وعملي الحالي، والهدف من إعداد هذا الملف.</p></a>
+      <a class="glass crit" href="cv.html"><span class="k">02</span><h3>السيرة الذاتية</h3><p>المسار المهني والعلمي، ومجالات الخبرة، والإسهامات في التقييم والتقويم.</p></a>
+      <a class="glass crit" href="course.html"><span class="k">03</span><h3>النواتج والرحلة</h3><p>نواتج تعلم المقرر الأربعة بشواهدها، ومسار إعداد الملف عبر الفصل.</p></a>
+      <a class="glass crit" href="works.html"><span class="k">04</span><h3>نماذج الأعمال</h3><p>اختبار تحصيلي، ومشاركة في منتدى النقاش، وسلم تقدير تحليلي، بأوصافها وشواهدها.</p></a>
+      <a class="glass crit" href="practice.html"><span class="k">05</span><h3>أدلة الممارسة المهنية</h3><p>التقييم الذاتي، وتقويم الأقران، والتغذية الراجعة، وتطوير الأداة قبل التعديل وبعده.</p></a>
+      <a class="glass crit" href="reflection.html"><span class="k">06</span><h3>تأملاتي</h3><p>تأمل لكل محاضرة، وتأمل في كل عمل، والتأمل الختامي، ورسالة امتنان.</p></a>
+      <a class="glass crit" href="criteria.html"><span class="k">07</span><h3>دليل الملف</h3><p>كيف يحقق الملف معايير التقييم، وأين يجد المقيِّم شاهد كل معيار.</p></a>
     </div>
   </div>
 </section>
-
-<section id="cv" class="block">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="no">02 · السيرة الذاتية</div><h2>محطات من مسيرتي المهنية</h2></div>
-      <p>خبرة تجمع بين الميدان التربوي ورسم السياسات، من غرفة الصف إلى تمثيل الوزارة دولياً.</p>
-    </div>
-
-    <div class="stats">
-      <div class="glass stat rise"><strong>+12</strong><span>سنة خبرة معتمدة في التعليم</span></div>
-      <div class="glass stat rise d1"><strong>+10</strong><span>سنوات في تدريب منهج مونتيسوري</span></div>
-      <div class="glass stat rise d2"><strong>G20</strong><span>تمثيل الوزارة في مجموعة عمل التعليم</span></div>
-      <div class="glass stat rise d3"><strong>1</strong><span>كتاب في منهجية مونتيسوري من تأليفي</span></div>
-    </div>
-
-    <div class="cv">
-      <div class="glass timeline">
-        <h3>المسار المهني والعلمي</h3>
-        <ol class="tl">
-          <li>
-            <span class="tag">المؤهل العلمي</span>
-            <h4>بكالوريوس التربية، تخصص رياض الأطفال</h4>
-            <p>جامعة الملك سعود</p>
-          </li>
-          <li>
-            <span class="tag">الميدان التربوي</span>
-            <h4>معلمة مونتيسوري، ثم مدربة لمنهج مونتيسوري</h4>
-            <p>أكثر من عشر سنوات في التدريب، مع اهتمام خاص بالتعلم الفردي.</p>
-          </li>
-          <li>
-            <span class="tag">الإشراف</span>
-            <h4>مشرف عموم رياض الأطفال</h4>
-            <p>الإدارة العامة لرياض الأطفال بوزارة التعليم.</p>
-          </li>
-          <li>
-            <span class="tag">مشروعات وطنية</span>
-            <h4>ممثلة الوزارة في مشروع تأهيل معلمات رياض الأطفال لتدريس الفنون الأدائية</h4>
-          </li>
-          <li>
-            <span class="tag">تمثيل دولي · 2025</span>
-            <h4>ممثلة وزارة التعليم في مجموعة عمل التعليم لمجموعة العشرين</h4>
-            <p>جنوب أفريقيا، مع إعداد العرض المعتمد من الوزارة وتقديمه.</p>
-          </li>
-          <li class="now">
-            <span class="tag">حالياً</span>
-            <h4>أخصائي سياسات التعليم الخاص قبل الجامعي</h4>
-            <p>وكالة التعليم الخاص، ديوان وزارة التعليم: رسم السياسات، وتطوير المعايير، والتنسيق بين الجهات.</p>
-          </li>
-        </ol>
-      </div>
-
-      <div class="side">
-        <div class="glass rise d1">
-          <h3>مجالات الخبرة</h3>
-          <div class="skills">
-            <span>رسم السياسات التعليمية</span>
-            <span>تطوير المعايير</span>
-            <span>بناء أدوات التقييم والروبركس</span>
-            <span>التصميم التعليمي</span>
-            <span>تحكيم الحقائب التدريبية</span>
-            <span>التقييم الذاتي للجودة</span>
-            <span>تصميم المناهج</span>
-            <span>تصميم الحقائب التدريبية</span>
-            <span>البحث التربوي</span>
-            <span>التنسيق بين الجهات</span>
-            <span>تصميم البيئات الصفية</span>
-          </div>
-        </div>
-        <div class="glass rise d2 hl">
-          <h3>إسهامات في التقييم والتقويم</h3>
-          <ul class="contrib">
-            <li><i></i><span>إعداد معايير التقويم والاعتماد المدرسي لمدارس الطفولة المبكرة ورياض الأطفال ضمن الدليل الإجرائي للتقويم المدرسي الذاتي (1447هـ/2025م)، بالتنسيق مع هيئة تقويم التعليم والتدريب.</span></li>
-            <li><i></i><span>إعداد نموذج تقييم أداء معلمة رياض الأطفال وسلم تقديره ضمن الدليل الإرشادي لنظام تقييم أداء شاغلي الوظائف التعليمية، بالتنسيق مع إدارة الموارد البشرية في الوزارة.</span></li>
-            <li><i></i><span>إعداد أداة التقييم الذاتي الشامل لجودة التعليم في الطفولة المبكرة.</span></li>
-          </ul>
-        </div>
-        <div class="glass rise d3">
-          <h3>اعتمادات وإسهامات مهنية</h3>
-          <ul class="contrib">
-            <li><i></i><span>رخصة مصمم تعليمي معتمد من المعهد الوطني للتطوير المهني التعليمي.</span></li>
-            <li><i></i><span>محكّمة للحقائب التدريبية في المعهد الوطني للتطوير المهني التعليمي.</span></li>
-            <li><i></i><span>مدربة معتمدة.</span></li>
-            <li><i></i><span>شهادة في إدارة المشاريع.</span></li>
-            <li><i></i><span>شهادة في إدارة المخاطر.</span></li>
-            <li><i></i><span>شهادة في تحليل البيانات باستخدام Power BI.</span></li>
-            <li><i></i><span>تأليف كتاب عن منهجية مونتيسوري.</span></li>
-            <li><i></i><span>تأسيس منصة «آفاق الطفولة» للتدريب والاستشارات وإنتاج المحتوى في الطفولة المبكرة.</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="course" class="block">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="no">03 · المقرر</div><h2>نواتج تعلم المقرر التي يوثقها الملف</h2></div>
-      <p>يهدف المقرر إلى التعريف بالمفاهيم الأساسية للتقييم والتقويم التعليمي والتمييز بينها، واستعراض النماذج والتطبيقات المختلفة في التقييم الإلكتروني، وتصميم أدوات تقييمية وتحليلها وتطبيقها.</p>
-    </div>
-    <div class="course-card glass">
-      <div class="cc-item"><span>المقرر</span><b>تقييم وتقويم التعلم</b></div>
-      <div class="cc-item"><span>الرمز</span><b>تقن 813</b></div>
-      <div class="cc-item"><span>الساعات المعتمدة</span><b>ساعتان</b></div>
-      <div class="cc-item"><span>الكلية / القسم</span><b>التربية والتنمية البشرية / التعليم والتعلم</b></div>
-      <div class="cc-item cc-prof"><span>أستاذة المقرر</span><b>أ.د. ريم عبدالله المعيذر</b><small>أستاذ</small></div>
-    </div>
-    <div class="goals">
-      <div class="glass goal rise"><div class="n bg-mint">1</div><p>التمييز بين المفاهيم والأنواع والخصائص والأدوار الأساسية لتقييم وتقويم التعلم.</p><div class="evs"><a class="ev" href="#work-test">الاختبار</a><a class="ev" href="#work-forum">المنتدى</a><a class="ev" href="#reflection" data-rtab="rt-lec">المحاضرات</a></div></div>
-      <div class="glass goal rise d1"><div class="n bg-sky">2</div><p>شرح أساليب التقويم المتنوعة وكيفية توظيفها في تقييم ودعم التعلم.</p><div class="evs"><a class="ev" href="#work-test">الاختبار</a><a class="ev" href="#work-forum">المنتدى</a><a class="ev" href="#work-rubric">الروبرك</a><a class="ev" href="#reflection" data-rtab="rt-lec">المحاضرات</a></div></div>
-      <div class="glass goal rise d2"><div class="n bg-lilac">3</div><p>تصميم أدوات تقييم هادفة لقياس نتائج التعلم بناءً على التغذية الراجعة وبيانات التعلم.</p><div class="evs"><a class="ev" href="#work-test">الاختبار</a><a class="ev" href="#work-rubric">الروبرك</a><a class="ev" href="#practice">الممارسة المهنية</a><a class="ev" href="#reflection" data-rtab="rt-lec">المحاضرات</a></div></div>
-      <div class="glass goal rise d3"><div class="n bg-peach">4</div><p>الالتزام بالقواعد والمسؤوليات المهنية في التقييم والتقويم.</p><div class="evs"><a class="ev" href="#work-test">الاختبار</a><a class="ev" href="#work-rubric">الروبرك</a><a class="ev" href="#practice">الممارسة المهنية</a><a class="ev" href="#reflection" data-rtab="rt-lec">المحاضرات</a></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="journey" class="block">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="no">04 · الرحلة</div><h2>مسار إعداد الملف عبر الفصل</h2></div>
-      <p>من طرح التكليف إلى الاستعداد للاختبار النهائي. النقطة المضيئة موقعي الآن في الرحلة.</p>
-    </div>
-    <div class="legend" aria-hidden="true"><span><i class="bg-lilac"></i>تكليف</span><span><i class="bg-sky"></i>بناء وإعداد</span><span><i class="bg-mint"></i>تسليم ومشاركة</span><span><i class="bg-peach"></i>اختبار</span></div>
-    <ol class="journey" id="journeyList">
-      <li class="j done"><i class="bg-lilac"></i><time>14 سبتمبر 2026</time><h4>طرح موضوع النقاش</h4><p>توظيف مراحل التصميم التعليمي في مهمة تقييم من سياق العمل.</p></li>
-      <li class="j done"><i class="bg-mint"></i><time>22 سبتمبر 2026</time><h4>مشاركتي في منتدى النقاش</h4><p>العمل الثاني في هذا الملف.</p></li>
-      <li class="j done"><i class="bg-lilac"></i><time>أواخر سبتمبر 2026</time><h4>طرح تكليف ملف الإنجاز الإلكتروني</h4><p>40 درجة، بمعايير تقويم معلنة.</p></li>
-      <li class="j done"><i class="bg-peach"></i><time>6 أكتوبر 2026</time><h4>الاختبار القصير الأول</h4><p>ومنه تأمل «حين كنتُ أنا المختبَرة».</p></li>
-      <li class="j done"><i class="bg-sky"></i><time>أكتوبر 2026</time><h4>بناء الاختبار التحصيلي</h4><p>تحليل المحتوى، وجدول المواصفات، والتحكيم، والتجربة على المتعلمين.</p></li>
-      <li class="j done"><i class="bg-mint"></i><time>17 أكتوبر 2026</time><h4>تسليم تصميم الاختبار التحصيلي</h4><p>العمل الأول في هذا الملف.</p></li>
-      <li class="j done"><i class="bg-peach"></i><time>بعد تسليم الاختبار التحصيلي</time><h4>الاختبار الفصلي</h4><p>ومنه تأمل «حين يصبح المكان جزءاً من الاختبار».</p></li>
-      <li class="j done"><i class="bg-mint"></i><time>بعد 20 نوفمبر 2026</time><h4>تصميم سلم التقدير (الروبرك)</h4><p>العمل الثالث في هذا الملف، وهو عمل فردي.</p></li>
-      <li class="j now"><i class="bg-sky"></i><time>من 20 نوفمبر 2026</time><h4>بناء ملف الإنجاز</h4><p>الهيكل، والأعمال، وتأملات المحاضرات العشر، وأدلة الممارسة المهنية.</p></li>
-      <li class="j next"><i class="bg-mint"></i><time>نحو 9 ديسمبر 2026</time><h4>تسليم ملف الإنجاز</h4><p>قبل الاختبار النهائي بأسبوعين على الأقل، ويُعتمد الموعد النهائي من أستاذة المقرر.</p></li>
-      <li class="j next"><i class="bg-peach"></i><time>23 ديسمبر 2026</time><h4>الاستعداد للاختبار النهائي</h4><p>من 8:30 إلى 10:30 صباحاً.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section id="works" class="block">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="no">05 · نماذج الأعمال</div><h2>أعمال المقرر وشواهدها</h2></div>
-      <p>لكل عمل وصف يوضح سياقه، ودوري فيه، وشواهده، وارتباطه بأهداف المقرر، وتأملي فيه.</p>
-    </div>
-
-    <article id="work-test" class="glass work">
-      <header class="work-top">
-        <div>
-          <div class="pills"><span class="pill p-group">عمل جماعي · 6 عضوات</span><span class="pill p-term">الفصل الدراسي الأول 1448هـ</span></div>
-          <h3>بناء اختبار تحصيلي: لغتي، الصف الثالث الابتدائي</h3>
-          <p class="lead">اختبار تحصيلي للوحدة الأولى «التعامل مع الآخرين»، بُني على مراحل التخطيط والتصميم والإخراج، وحُكّم، وجُرّب على متعلمين فعليين، ثم عُدّل في ضوء التحكيم والتجربة، وقُولب إلكترونياً في نماذج قوقل.</p>
-        </div>
-        <div class="goal-tags" aria-label="نواتج تعلم المقرر التي يحققها">
-          <span class="bg-mint">1</span><span class="bg-sky">2</span><span class="bg-lilac">3</span><span class="bg-peach">4</span>
-          <small>نواتج تعلم المقرر المحققة</small>
-        </div>
-      </header>
-
-      <div class="kpis">
-        <div><strong>62</strong><span>هدفاً سلوكياً</span></div>
-        <div><strong>18</strong><span>فقرة</span></div>
-        <div><strong>20</strong><span>درجة</span></div>
-        <div><strong>45</strong><span>دقيقة</span></div>
-        <div><strong>6</strong><span>محكّمات</span></div>
-        <div><strong>80%</strong><span>متوسط التطبيق الفعلي</span></div>
-      </div>
-
-      <div class="acts">
-        <a class="to-ref" href="#reflection" data-rtab="rt-works">تأملي في هذا العمل</a>
-        <a class="dl" href="files/achievement-test.pdf" target="_blank" rel="noopener">تنزيل العمل كاملاً (PDF)</a>
-      </div>
-      <div class="tabs" role="tablist" aria-label="تفاصيل العمل">
-        <button role="tab" id="t-path" aria-selected="true" aria-controls="p-path">مسار البناء</button>
-        <button role="tab" id="t-change" aria-selected="false" aria-controls="p-change">ما كشفته التجربة</button>
-        <button role="tab" id="t-link" aria-selected="false" aria-controls="p-link">الربط بالأهداف</button>
-        <button role="tab" id="t-ev" aria-selected="false" aria-controls="p-ev">الشواهد</button>
-      </div>
-
-      <div class="panel" role="tabpanel" id="p-path" aria-labelledby="t-path">
-        <p class="hint">المراحل التي توليتها مميزة باللون. انقري أي مرحلة لعرض تفاصيلها.</p>
-        <div class="steps">
-          <button class="step mine" data-d="حُلل محتوى الوحدة إلى حقائق ومفاهيم ومهارات لكل مكون من المكونات الخمسة، واستُبعد الأداء القرائي لأن قياسه شفهي. شاركت فيها مع ريناد فلمبان."><b>1</b>تحليل المحتوى</button>
-          <button class="step" data-d="صيغ 62 هدفاً سلوكياً قابلاً للقياس، ورُبطت بمستويات بلوم الخمسة."><b>2</b>صياغة الأهداف</button>
-          <button class="step" data-d="وُزعت الفقرات والدرجات على المكونات بحسب عدد الحصص (32 حصة)، وعلى مستويات التفكير."><b>3</b>جدول المواصفات</button>
-          <button class="step" data-d="صيغت 18 فقرة متدرجة من التذكر إلى الاستنتاج، مع مفتاح تصحيح وروبرك لفقرتي الخط والإملاء."><b>4</b>صياغة الأسئلة</button>
-          <button class="step mine" data-d="أرسلت الاختبار إلى المحكمات واستلمت ملاحظاتهن: ثلاث زميلات، ومعلمتان للصفوف الأولية، ومحكّمة خارجية متخصصة. ثم عدّلناه في ضوئها مع البتول القحطاني."><b>5</b>التحكيم والتعديل</button>
-          <button class="step" data-d="طُبق الاختبار فعلياً على ثلاثة متعلمين، وجاء متوسطهم 8 من 10."><b>6</b>التجربة</button>
-          <button class="step" data-d="كُتبت تعليمات الطالبة والمعلمة، وقُولب الاختبار في نماذج قوقل بالتصحيح الآلي لأسئلة الاختيار من متعدد."><b>7</b>التعليمات والقولبة</button>
-          <button class="step" data-d="قيّمت كل عضوة الاختبار فردياً وفق المعايير، ثم راجعنا الملاحظات جماعياً ونفذنا التعديلات النهائية."><b>8</b>التغذية الراجعة</button>
-          <button class="step mine" data-d="أعددت العرض الختامي مع البتول القحطاني، وتوليت التنسيق الكامل للعمل ومراجعته النهائية قبل التسليم."><b>9</b>الإخراج النهائي</button>
-        </div>
-        <div class="step-detail" id="stepDetail" aria-live="polite">حُلل محتوى الوحدة إلى حقائق ومفاهيم ومهارات لكل مكون من المكونات الخمسة، واستُبعد الأداء القرائي لأن قياسه شفهي. شاركت فيها مع ريناد فلمبان.</div>
-        <div class="role"><h4>دوري في العمل</h4><p>المشاركة في تحليل المحتوى، والتحكيم والتعديل بعده، والتواصل مع المحكمات، وإعداد العرض الختامي، والتنسيق الكامل للعمل ومراجعته النهائية قبل التسليم. ومن ملاحظاتي في التقييم الفردي أن الإجابة الصحيحة جاءت في البديل (ب) في سبع فقرات من تسع، فوُزعت الإجابات على البدائل الأربعة توزيعاً متوازناً.</p></div>
-      </div>
-
-      <div class="panel" role="tabpanel" id="p-change" aria-labelledby="t-change" hidden>
-        <p class="hint">انقري البطاقة لترين الفقرة قبل التعديل وبعده.</p>
-        <div class="flips">
-          <button class="flip"><span class="f front"><em>نص الفهم</em>الفقرة الخامسة تسأل عن ضد كلمة «أقلعت»، والكلمة لا ترد في النص.</span><span class="f back"><em>بعد التعديل</em>أضيفت إلى النص جملة ترد فيها الكلمة في سياقها، فاتصل السؤال بالنص الذي يقيس فهمه.</span></button>
-          <button class="flip"><span class="f front"><em>بدائل الاختيار</em>ثلاثة بدائل، والإجابة الصحيحة (ب) في سبع فقرات من تسع.</span><span class="f back"><em>بعد التعديل</em>أربعة بدائل لكل فقرة، والإجابات الصحيحة موزعة عليها توزيعاً متوازناً حتى لا تخمّن الطالبة.</span></button>
-          <button class="flip"><span class="f front"><em>الفقرة الرابعة</em>معامل تمييزها صفر؛ لأن البديل الصحيح أوضح من غيره.</span><span class="f back"><em>بعد التعديل</em>صيغت مشتتات أقرب إلى الإجابة الصحيحة في المعنى.</span></button>
-          <button class="flip"><span class="f front"><em>العينة</em>الاختبار مصوغ بصيغة المؤنث، وكان بين المختبَرين طالب.</span><span class="f back"><em>التوصية</em>إعداد نسخة بصيغة المذكر عند تطبيق الاختبار على البنين.</span></button>
-        </div>
-        <p class="note">قراءة النتائج: جاءت درجات الأوراق الثلاث 9 و8 و7 من 10، بمتوسط 80%. واكتفينا بهذه المؤشرات الوصفية؛ فحساب معامل ثبات مستقر يحتاج إلى عينة أكبر، ولذلك نوصي بإعادة التجربة على عينة أكبر قبل اعتماد الاختبار.</p>
-      </div>
-
-      <div class="panel" role="tabpanel" id="p-link" aria-labelledby="t-link" hidden>
-        <div class="tbl-wrap">
-          <table class="map">
-            <thead><tr><th>ناتج تعلم المقرر</th><th>كيف يتحقق في هذا العمل</th></tr></thead>
-            <tbody>
-              <tr><td><span class="n bg-mint">1</span>التمييز بين المفاهيم والأنواع والخصائص</td><td>تصنيف الأهداف والفقرات وفق مستويات بلوم، والتمييز بين أدلة الصدق ومؤشرات الثبات والصعوبة والتمييز.</td></tr>
-              <tr><td><span class="n bg-sky">2</span>شرح أساليب التقويم وتوظيفها</td><td>توظيف الاختبار الإلكتروني في نماذج قوقل بالتصحيح الآلي، والجمع بين الأسئلة الموضوعية وتقدير الأداء بروبرك في فقرتي الخط والإملاء.</td></tr>
-              <tr><td><span class="n bg-lilac">3</span>تصميم أدوات تقييم بناءً على التغذية الراجعة وبيانات التعلم</td><td>بناء اختبار متكامل من تحليل المحتوى إلى مفتاح التصحيح، ثم تعديله في ضوء ملاحظات التحكيم ونتائج التجربة ومؤشرات الصعوبة والتمييز.</td></tr>
-              <tr><td><span class="n bg-peach">4</span>الالتزام بالقواعد والمسؤوليات المهنية</td><td>التحكيم قبل الاعتماد، والتقييم الفردي ثم المراجعة الجماعية، والإفصاح عن حدود العينة وقراءة نتائجها في حدود عينتها.</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="panel" role="tabpanel" id="p-ev" aria-labelledby="t-ev" hidden>
-        <p class="hint">صفحات من العرض الختامي للعمل. انقري الصورة لتكبيرها.</p>
-        <div class="gallery">
-          <button class="shot" data-src="img/test-1.jpg" data-cap="الغلاف وفريق العمل"><img src="img/test-1.jpg" alt="غلاف العمل" loading="lazy"><span>الغلاف وفريق العمل</span></button>
-          <button class="shot" data-src="img/test-2.jpg" data-cap="مسار إعداد الاختبار وتوزيع المهام"><img src="img/test-2.jpg" alt="مسار إعداد الاختبار" loading="lazy"><span>مسار الإعداد</span></button>
-          <button class="shot" data-src="img/test-8.jpg" data-cap="جدول المواصفات المعتمد"><img src="img/test-8.jpg" alt="جدول المواصفات" loading="lazy"><span>جدول المواصفات</span></button>
-          <button class="shot" data-src="img/test-15.jpg" data-cap="التحكيم الخارجي وما نُفذ منه"><img src="img/test-15.jpg" alt="التحكيم الخارجي" loading="lazy"><span>التحكيم الخارجي</span></button>
-          <button class="shot" data-src="img/test-26.jpg" data-cap="ما عُدّل في الاختبار قبل التعديل وبعده"><img src="img/test-26.jpg" alt="التعديلات" loading="lazy"><span>التعديلات</span></button>
-          <button class="shot" data-src="img/test-31.jpg" data-cap="الاختبار في صورته النهائية"><img src="img/test-31.jpg" alt="الاختبار النهائي" loading="lazy"><span>الصورة النهائية</span></button>
-        </div>
-        <a class="btn main ext" href="https://docs.google.com/forms/d/e/1FAIpQLSeDwQ9IotueIGDhU4yydew2WT0_3B9ZrpejwAgHa8aXkpjzTA/viewform" target="_blank" rel="noopener">فتح الاختبار الإلكتروني في نماذج قوقل</a>
-      </div>
-
-
-    </article>
-
-    <article id="work-forum" class="glass work">
-      <header class="work-top">
-        <div>
-          <div class="pills"><span class="pill p-solo">عمل فردي</span><span class="pill p-term">منتدى النقاش · 22 سبتمبر 2026</span></div>
-          <h3>مهمة تقييم من منظور التصميم التعليمي</h3>
-          <p class="lead">مشاركة في منتدى النقاش على البلاك بورد، تصف كيف يمكن توظيف مراحل التصميم التعليمي في أداء مهمة تقييم مطلوبة في سياق العمل، في حدود مئة كلمة.</p>
-        </div>
-        <div class="goal-tags" aria-label="نواتج تعلم المقرر التي يحققها">
-          <span class="bg-mint">1</span><span class="bg-sky">2</span>
-          <small>نواتج تعلم المقرر المحققة</small>
-        </div>
-      </header>
-
-      <div class="forum">
-        <div class="forum-left">
-          <div class="q">
-            <b>موضوع النقاش</b>
-            <p>صفي كيف يمكنك توظيف واقتراح خطوات أو مراحل تضمن قيامك بمهمة تقييم مطلوبة منك في سياق عملك، على أتم وجه، ومن منظور التصميم التعليمي.</p>
-          </div>
-          <div class="q mine-q">
-            <b>مشاركتي</b>
-            <p>عند تكليفي بتقييم برنامج تدريبي لمعلمات رياض الأطفال، أتعامل مع المهمة بوصفها عملية منظمة تهدف إلى تحسين البرنامج وقياس أثره، مستفيدةً من مراحل التصميم التعليمي. انقري أي مرحلة في الدائرة لعرضها.</p>
-          </div>
-          <div class="gallery g2">
-            <button class="shot" data-src="img/forum-q.png" data-cap="موضوع النقاش في البلاك بورد"><img src="img/forum-q.png" alt="موضوع النقاش" loading="lazy"><span>موضوع النقاش</span></button>
-            <button class="shot" data-src="img/forum-post.png" data-cap="مشاركتي في المنتدى بتاريخ 22 سبتمبر 2026"><img src="img/forum-post.png" alt="مشاركتي في المنتدى" loading="lazy"><span>مشاركتي الأصلية</span></button>
-          </div>
-        </div>
-
-        <div class="cycle" id="cycle">
-          <div class="cycle-ring" aria-hidden="true"></div>
-          <div class="cycle-core" aria-live="polite"><b id="cyT">التحليل</b><span id="cyD">تحديد هدف التقييم، واحتياجات المعلمات، وواقع تطبيق البرنامج.</span></div>
-          <button class="node on" data-d="تحديد هدف التقييم، واحتياجات المعلمات، وواقع تطبيق البرنامج.">التحليل</button>
-          <button class="node" data-d="وضع معايير ومؤشرات واضحة ترتبط بأهداف البرنامج.">التصميم</button>
-          <button class="node" data-d="إعداد أدوات مناسبة، مثل الاستبانة والملاحظة وتحليل الأداء، والتحقق من وضوحها.">التطوير</button>
-          <button class="node" data-d="تطبيق الأدوات قبل التدريب وأثناءه وبعده؛ لقياس التغير الفعلي.">التنفيذ</button>
-          <button class="node" data-d="تحليل النتائج، وتحديد جوانب القوة وفرص التحسين.">التقويم</button>
-          <button class="node" data-d="تحويل النتائج إلى توصيات قابلة للتنفيذ، ومتابعة أثرها في الممارسة التعليمية.">المتابعة</button>
-        </div>
-      </div>
-
-
-      <a class="to-ref" href="#reflection" data-rtab="rt-works">تأملي في هذا العمل</a>
-    </article>
-
-    <article id="work-rubric" class="glass work">
-      <header class="work-top">
-        <div>
-          <div class="pills"><span class="pill p-solo">عمل فردي</span><span class="pill p-term">نموذج تقويم أداء · الفصل الدراسي الأول 1448هـ</span></div>
-          <h3>سلم تقدير تحليلي (روبرك): مهارة كتابة رسالة شكر</h3>
-          <p class="lead">ومن هذا المنطلق، صُمّم سلم تقدير تحليلي لتقويم أداء الطالبات في كتابة رسالة شكر، وفق معايير مشتقة من نواتج التعلم المستهدفة ومستويات أداء متدرجة ومتوازية، بما يحقق موضوعية التقويم، ويسهم في تقديم تغذية راجعة داعمة للتعلم.</p>
-        </div>
-        <div class="goal-tags" aria-label="نواتج تعلم المقرر التي يحققها">
-          <span class="bg-sky">2</span><span class="bg-lilac">3</span><span class="bg-peach">4</span>
-          <small>نواتج تعلم المقرر المحققة</small>
-        </div>
-      </header>
-
-      <div class="kpis">
-        <div><strong>6</strong><span>معايير</span></div>
-        <div><strong>4</strong><span>مستويات أداء</span></div>
-        <div><strong>24</strong><span>الدرجة الكلية</span></div>
-        <div><strong>3</strong><span>نواتج تعلم مستهدفة</span></div>
-        <div><strong>25–20</strong><span>دقيقة للمهمة</span></div>
-        <div><strong>8</strong><span>بنود قائمة التحقق</span></div>
-      </div>
-
-      <div class="acts">
-        <a class="to-ref" href="#reflection" data-rtab="rt-works">تأملي في هذا العمل</a>
-        <a class="dl" href="files/thank-you-rubric.pdf" target="_blank" rel="noopener">تنزيل الروبرك كاملاً (PDF)</a>
-      </div>
-      <div class="tabs" role="tablist" aria-label="تفاصيل الروبرك">
-        <button role="tab" id="r-t1" aria-selected="true" aria-controls="r-p1">المهمة والنواتج</button>
-        <button role="tab" id="r-t2" aria-selected="false" aria-controls="r-p2">سلم التقدير</button>
-        <button role="tab" id="r-t3" aria-selected="false" aria-controls="r-p3">سياق الاستخدام</button>
-        <button role="tab" id="r-t4" aria-selected="false" aria-controls="r-p4">التغذية الراجعة</button>
-        <button role="tab" id="r-t5" aria-selected="false" aria-controls="r-p5">التقويم الذاتي والأقران</button>
-        <button role="tab" id="r-t6" aria-selected="false" aria-controls="r-p6">الربط بالمقرر</button>
-      </div>
-
-      <div class="panel" role="tabpanel" id="r-p1" aria-labelledby="r-t1">
-        <div class="rb-info">
-          <div><b>المادة</b><span>لغتي</span></div><div><b>الصف</b><span>الثالث الابتدائي</span></div><div><b>المكون</b><span>التعبير الكتابي</span></div><div><b>المهارة</b><span>كتابة رسالة شكر</span></div>
-        </div>
-        <div class="rb-two">
-          <div class="rb-box"><h4>نواتج التعلم المستهدفة</h4><p>يُتوقع في نهاية المهمة الأدائية أن تكون الطالبة قادرة على أن:</p><ol><li>تكتب رسالة شكر مكتملة العناصر الأساسية، مرتبة في مواضعها الصحيحة.</li><li>تعبّر عن الشكر والامتنان بأفكار واضحة ومترابطة وعبارات ملائمة.</li><li>توظّف القواعد الإملائية واللغوية المدروسة وعلامات الترقيم توظيفًا صحيحًا في كتابة الرسالة.</li></ol></div>
-          <div class="rb-box"><h4>تعريف المهمة الأدائية</h4><p>تُكلَّف كل طالبة بكتابة رسالة شكر إلى شخص كان له أثر إيجابي في حياتها، مثل: الوالدين، أو الإخوة، أو المعلمة، تعبّر فيها عن امتنانها، وتوضح سبب الشكر والموقف الذي حدث وأثره عليها، مع مراعاة اكتمال عناصر الرسالة، وتسلسل الأفكار وترابطها، وسلامة الكتابة.</p></div>
-        </div>
-        <div class="rb-box rb-student"><h4>صياغة المهمة الموجهة للطالبة</h4><p>تخيّلي أن شخصًا قدّم لكِ شيئًا جميلًا، وأردتِ أن تعبّري له عن شكرك وامتنانك. اكتبي له رسالة شكر لا تقل عن ثلاثة أسطر، مع مراعاة ما يأتي:</p><ul><li>كتابة اسم الشخص الذي توجّهين إليه الرسالة.</li><li>البدء بتحية مناسبة.</li><li>توضيح سبب الشكر، والموقف الذي حدث، وأثره عليكِ.</li><li>التعبير عن مشاعرك بعبارات شكر متنوعة ومناسبة للشخص الذي تكتبين إليه.</li><li>ترتيب أفكارك وربطها بأدوات الربط (و، ثم، لأن).</li><li>إنهاء الرسالة بعبارة ختامية، ثم كتابة اسمك.</li><li>مراعاة صحة الإملاء، ووضع علامات الترقيم في مواضعها.</li></ul></div>
-      </div>
-
-      <div class="panel" role="tabpanel" id="r-p2" aria-labelledby="r-t2" hidden>
-        <div class="tbl-wrap"><table class="rb-table"><thead><tr><th>معيار التقويم</th><th>ممتاز (4)</th><th>جيد جدًا (3)</th><th>جيد (2)</th><th>بحاجة إلى دعم (1)</th></tr></thead><tbody><tr><td>اكتمال عناصر الرسالة وشكلها</td><td>تتضمن العناصر الخمسة في مواضعها الصحيحة، ولا تقل الرسالة عن ثلاثة أسطر.</td><td>تتضمن أربعة عناصر، أو تتضمن العناصر الخمسة مع وضع أحدها في غير موضعه.</td><td>تتضمن ثلاثة عناصر، أو تكتمل عناصرها لكنها تقل عن ثلاثة أسطر.</td><td>تتضمن عنصرين أو أقل.</td></tr><tr><td>وضوح سبب الشكر</td><td>توضح سبب الشكر، وتذكر موقفًا محددًا، وتبيّن أثره عليها.</td><td>توضح سبب الشكر، وتذكر موقفًا محددًا، دون بيان أثره عليها.</td><td>تذكر سببًا عامًا للشكر دون ذكر موقف محدد.</td><td>لا يتضح سبب الشكر في الرسالة.</td></tr><tr><td>تسلسل الأفكار وترابطها</td><td>تعرض الأفكار مرتبة ومترابطة دون أي خلل.</td><td>يظهر خلل في التسلسل أو الربط في موضع واحد.</td><td>يظهر خلل في التسلسل أو الربط في موضعين.</td><td>يظهر خلل في ثلاثة مواضع فأكثر، أو تأتي الأفكار متفرقة.</td></tr><tr><td>التعبير عن الشكر والامتنان</td><td>تستخدم عبارات شكر متنوعة وملائمة للشخص المرسَل إليه، دون تكرار.</td><td>تستخدم عبارات شكر ملائمة للشخص المرسَل إليه، مع تكرار في بعضها.</td><td>تستخدم عبارة شكر واحدة، أو عبارات غير ملائمة للشخص المرسَل إليه.</td><td>لا تتضمن الرسالة عبارة تدل على الشكر والامتنان.</td></tr><tr><td>السلامة الإملائية واللغوية (في المهارات المدروسة)</td><td>لا تتضمن الرسالة أخطاء، أو تتضمن خطأً واحدًا.</td><td>تتضمن الرسالة خطأين.</td><td>تتضمن الرسالة ثلاثة أخطاء إلى أربعة.</td><td>تتضمن الرسالة خمسة أخطاء فأكثر.</td></tr><tr><td>استخدام علامات الترقيم</td><td>تضع علامات الترقيم في جميع المواضع اللازمة بصورة صحيحة.</td><td>تخطئ في علامة الترقيم أو تغفلها في موضع واحد.</td><td>تخطئ في علامة الترقيم أو تغفلها في موضعين إلى ثلاثة.</td><td>تخطئ في علامة الترقيم أو تغفلها في أربعة مواضع فأكثر.</td></tr></tbody></table></div>
-        <div class="rb-two">
-          <div class="rb-box"><h4>توضيحات لازمة لتطبيق السلم</h4><ul><li>عناصر الرسالة الخمسة: اسم المرسَل إليه، والتحية، ونص الرسالة، والخاتمة، واسم المرسِلة. ويُقدَّر في هذا المعيار وجود العنصر وموضعه فقط، أما جودة المضمون فتُقدَّر في المعايير الأخرى.</li><li>الخلل في التسلسل أو الربط: ورود فكرة في غير موضعها المنطقي (التحية، ثم سبب الشكر، ثم المشاعر، ثم الخاتمة)، أو الانتقال بين فكرتين دون أداة ربط مناسبة (و، ثم، لأن).</li><li>الأخطاء الإملائية واللغوية: تُحتسب الأخطاء في المهارات المدروسة فقط: همزتا الوصل والقطع، و(ال) الشمسية والقمرية، والهمزة المتوسطة على الألف. ويُحتسب الخطأ المتكرر في الكلمة نفسها مرة واحدة، ولا تُحتسب أخطاء الترقيم في هذا المعيار.</li><li>علامات الترقيم: يُقصد بها العلامات المدروسة: الفاصلة بعد التحية وبين الجمل المتعاطفة، والنقطة في نهاية الجملة.</li><li>الدرجة صفر: تُعطى الطالبة (0) في المعيار الذي يغيب كليًا عن رسالتها، مثل عدم استخدام أي علامة ترقيم.</li></ul></div>
-          <div class="rb-box"><h4>دليل رصد الدرجات</h4><ul><li>تُعطى الطالبة درجة واحدة لكل معيار وفق المستوى الذي يصف أداءها: ممتاز = 4، جيد جدًا = 3، جيد = 2، بحاجة إلى دعم = 1.</li><li>تُجمع درجات المعايير الستة، فتكون الدرجة الكلية من (24).</li><li>إذا تردد التقدير بين مستويين في أحد المعايير، تُعطى الطالبة المستوى الأدنى، وتُذكر في التغذية الراجعة الملاحظة التي منعتها من المستوى الأعلى.</li></ul><p>يُحدَّد التقدير العام وفق الجدول الآتي:</p><div class="tbl-wrap"><table class="rb-mini"><thead><tr><th>التقدير العام</th><th>الدرجة الكلية</th><th>الإجراء المترتب</th></tr></thead><tbody><tr><td>ممتاز</td><td>من 22 إلى 24</td><td>تعزيز الأداء</td></tr><tr><td>جيد جدًا</td><td>من 18 إلى 21</td><td>تحسين المعيار الأقل درجة</td></tr><tr><td>جيد</td><td>من 13 إلى 17</td><td>إعادة كتابة الرسالة بعد التغذية الراجعة</td></tr><tr><td>بحاجة إلى دعم</td><td>12 فأقل</td><td>دعم فردي، ثم إعادة كتابة الرسالة</td></tr></tbody></table></div></div>
-        </div>
-      </div>
-
-      <div class="panel" role="tabpanel" id="r-p3" aria-labelledby="r-t3" hidden>
-        <p class="rb-lead">يُطبّق النموذج في حصة التعبير الكتابي بعد دراسة درس الرسالة ونموذجها، وتنفّذ الطالبات المهمة كتابيًا داخل الفصل في نحو (20–25) دقيقة، ويُستخدم على النحو الآتي:</p>
-        <div class="flow"><div class="fl"><i>1</i><p>نوع التقويم: تقويم بنائي؛ تُعرض قائمة التحقق المبسطة على الطالبات قبل الكتابة ليعرفن المطلوب منهن.</p></div><div class="fl"><i>2</i><p>التقويم الذاتي: تراجع الطالبة رسالتها بقائمة التحقق المشتقة من معايير السلم (المرفقة في نهاية النموذج) قبل التسليم.</p></div><div class="fl"><i>3</i><p>تقويم الأقران: تتبادل كل طالبتين رسالتيهما، وتراجع كل منهما رسالة زميلتها بالقائمة نفسها، وتكتب لها ملاحظة واحدة لتحسينها.</p></div><div class="fl"><i>4</i><p>تقويم المعلمة: تقدّر معلمة المادة رسالة كل طالبة على المعايير الستة باستخدام سلم التقدير، وترصد الدرجات في بطاقة التقويم، ثم تقدّم التغذية الراجعة.</p></div><div class="fl"><i>5</i><p>إعادة الكتابة: تعيد الطالبة الحاصلة على تقدير (جيد) أو (بحاجة إلى دعم) كتابة رسالتها بعد التغذية الراجعة، ويُعاد تقديرها.</p></div></div>
-      </div>
-
-      <div class="panel" role="tabpanel" id="r-p4" aria-labelledby="r-t4" hidden>
-        <p class="rb-lead">تُقدَّم للطالبة عبارة التقدير العام، وتضيف إليها المعلمة عبارة المعيار الأقل درجة في رسالتها.</p>
-        <div class="rb-two">
-          <div class="rb-box"><h4>(أ) عبارات التقدير العام</h4><div class="tbl-wrap"><table class="rb-mini"><thead><tr><th>التقدير العام</th><th>عبارة التغذية الراجعة</th></tr></thead><tbody><tr><td>ممتاز</td><td>أحسنتِ؛ رسالتك مكتملة ومرتبة، وعبّرتِ فيها عن شكرك بأسلوب جميل ومناسب.</td></tr><tr><td>جيد جدًا</td><td>رسالتك جميلة وواضحة، ويمكنك تحسينها بمراجعة الملاحظة المكتوبة لكِ.</td></tr><tr><td>جيد</td><td>بداية جيدة؛ راجعي الملاحظة المكتوبة لكِ وقائمة التحقق، ثم أعيدي كتابة رسالتك.</td></tr><tr><td>بحاجة إلى دعم</td><td>استعيني بنموذج الرسالة الذي درستِه، وابدئي بتحديد الشخص الذي تشكرينه وسبب شكرك له، وسأساعدك في ذلك.</td></tr></tbody></table></div></div>
-          <div class="rb-box"><h4>(ب) عبارات المعيار الأقل درجة</h4><div class="tbl-wrap"><table class="rb-mini"><thead><tr><th>المعيار</th><th>عبارة التغذية الراجعة</th></tr></thead><tbody><tr><td>اكتمال العناصر وشكلها</td><td>راجعي عناصر الرسالة الخمسة، وتأكدي أن كل عنصر في مكانه الصحيح.</td></tr><tr><td>وضوح سبب الشكر</td><td>اذكري الموقف الذي حدث بالتحديد، وكيف أثّر فيكِ.</td></tr><tr><td>تسلسل الأفكار وترابطها</td><td>رتّبي أفكارك: التحية، ثم سبب الشكر، ثم مشاعرك، ثم الخاتمة، واربطي بينها بـ (و، ثم، لأن).</td></tr><tr><td>التعبير عن الشكر والامتنان</td><td>جرّبي عبارات شكر جديدة ومتنوعة تناسب الشخص الذي تكتبين إليه.</td></tr><tr><td>السلامة الإملائية واللغوية</td><td>راجعي الكلمات التي وضعتُ تحتها خطًّا، وصحّحيها بالرجوع إلى ما درستِه.</td></tr><tr><td>علامات الترقيم</td><td>ضعي الفاصلة بعد التحية وبين الجمل، والنقطة في نهاية كل جملة.</td></tr></tbody></table></div></div>
-        </div>
-      </div>
-
-      <div class="panel" role="tabpanel" id="r-p5" aria-labelledby="r-t5" hidden>
-        <p class="rb-lead">قائمة تحقق مشتقة من معايير السلم، تراجع بها الطالبة رسالتها قبل التسليم، ثم تراجع بها رسالة زميلتها وتكتب لها ملاحظة واحدة لتحسينها.</p>
-        <div class="checklist"><label><input type="checkbox"> <span>1- كتبتُ اسم الشخص الذي أشكره.</span></label><label><input type="checkbox"> <span>2- بدأتُ رسالتي بتحية مناسبة.</span></label><label><input type="checkbox"> <span>3- ذكرتُ سبب شكري، والموقف الذي حدث، وأثره عليّ.</span></label><label><input type="checkbox"> <span>4- عبّرتُ عن مشاعري بعبارات شكر متنوعة ومناسبة.</span></label><label><input type="checkbox"> <span>5- رتّبتُ أفكاري، واستخدمتُ أدوات الربط (و، ثم، لأن).</span></label><label><input type="checkbox"> <span>6- ختمتُ رسالتي بعبارة جميلة، وكتبتُ اسمي.</span></label><label><input type="checkbox"> <span>7- كتبتُ ثلاثة أسطر أو أكثر.</span></label><label><input type="checkbox"> <span>8- راجعتُ الإملاء، ووضعتُ علامات الترقيم في مواضعها.</span></label></div>
-        <p class="hint">جرّبي قائمة التحقق: انقري أي بند لتحديده.</p>
-      </div>
-
-      <div class="panel" role="tabpanel" id="r-p6" aria-labelledby="r-t6" hidden>
-        <h4 class="rb-h">مصفوفة ارتباط معايير السلم بنواتج تعلم المهمة</h4>
-        <div class="tbl-wrap"><table class="rb-mini"><thead><tr><th>ناتج التعلم</th><th>معايير الأداء المرتبطة به</th></tr></thead><tbody><tr><td>تكتب رسالة شكر مكتملة العناصر الأساسية، مرتبة في مواضعها الصحيحة.</td><td>اكتمال عناصر الرسالة وشكلها.</td></tr><tr><td>تعبّر عن الشكر والامتنان بأفكار واضحة ومترابطة وعبارات ملائمة.</td><td>وضوح سبب الشكر، وتسلسل الأفكار وترابطها، والتعبير عن الشكر والامتنان.</td></tr><tr><td>توظّف القواعد الإملائية واللغوية المدروسة وعلامات الترقيم توظيفًا صحيحًا في كتابة الرسالة.</td><td>السلامة الإملائية واللغوية (في المهارات المدروسة)، واستخدام علامات الترقيم.</td></tr></tbody></table></div>
-        <h4 class="rb-h">ارتباط العمل بنواتج تعلم المقرر</h4>
-        <div class="tbl-wrap">
-          <table class="map">
-            <thead><tr><th>ناتج تعلم المقرر</th><th>كيف يتحقق في هذا العمل</th></tr></thead>
-            <tbody>
-              <tr><td><span class="n bg-sky">2</span>شرح أساليب التقويم المتنوعة وكيفية توظيفها</td><td>توظيف تقويم الأداء بنموذج تحليلي في تقويم بنائي، يجمع التقويم الذاتي وتقويم الأقران وتقويم المعلمة وإعادة الكتابة.</td></tr>
-              <tr><td><span class="n bg-lilac">3</span>تصميم أدوات تقييم هادفة بناءً على التغذية الراجعة</td><td>سلم تقدير بستة معايير مشتقة من نواتج التعلم، ومستويات متدرجة ومتوازية، وعبارات تغذية راجعة مرتبطة بكل تقدير ومعيار.</td></tr>
-              <tr><td><span class="n bg-peach">4</span>الالتزام بالقواعد والمسؤوليات المهنية</td><td>توضيحات تضبط التقدير وتحدّ من الاجتهاد الشخصي، مثل احتساب الخطأ المتكرر مرة واحدة، وإعطاء المستوى الأدنى عند التردد مع ذكر سببه.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="note">المراجع: ماكتاي، جاي؛ دوبيت، كريستينا جيه؛ كاربو، إريك إم. (2024). تصميم مهام ومشاريع أداء حقيقية: أدوات التعلم والتقويم الهادف (ترجمة مكتب التربية العربي لدول الخليج). | McTighe, J. (2013). <i>Core learning: Assessing what matters</i>. School Improvement Network. | وزارة التعليم. (2025). الدليل الإرشادي لنظام تقييم أداء شاغلي الوظائف التعليمية (الإصدار الأول). | هيئة تقويم التعليم والتدريب. (2023). الدليل الإجرائي للتقويم المدرسي الذاتي (الإصدار الثاني). | هيئة تقويم التعليم والتدريب. (2025). الدليل الإجرائي للتقويم المدرسي الذاتي لمدارس الطفولة المبكرة ورياض الأطفال (الإصدار الأول).</p>
-      </div>
-
-
-    </article>
-  </div>
-</section>
-
-<section id="practice" class="block">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="no">06 · أدلة الممارسة المهنية</div><h2>أدلة الممارسة المهنية في التقييم والتقويم</h2></div>
-      <p>شواهد التزامي بالقواعد والمسؤوليات المهنية في أثناء تصميم الاختبار التحصيلي: التقييم الذاتي، وتقويم الأقران، والتغذية الراجعة، وتطوير الأداة في ضوئها.</p>
-    </div>
-
-    <div class="pr-nav" aria-hidden="true">
-      <span><i>1</i>التقييم الذاتي</span><span><i>2</i>تقويم الأقران</span><span><i>3</i>التغذية الراجعة</span><span><i>4</i>تطوير الأداة</span><span><i>5</i>تعليق تأملي</span>
-    </div>
-
-    <div class="pr-grid">
-      <article class="glass pr">
-        <span class="pr-k">1</span>
-        <h3>التقييم الذاتي لأداة القياس المصممة</h3>
-        <p class="pr-d">بعد اكتمال الصورة الأولية، قيّمت كل عضوة في المجموعة الاختبار منفردة وفق معايير تقييم التصميم، ثم راجعنا الملاحظات جماعياً.</p>
-        <div class="pr-quote">
-          <div><b>نقاط القوة</b><p>الملف مرتب على مراحل معايير التقييم، والاختبار يطابق جدول المواصفات بعد التصحيح.</p></div>
-          <div><b>ما يحتاج إلى تحسين</b><p>الإجابة الصحيحة هي (ب) في سبعة من تسعة أسئلة اختيار من متعدد، والأفضل توزيعها على البدائل حتى لا تخمّن الطالبة.</p></div>
-          <div><b>ما نُفّذ</b><p>وُزعت الإجابات الصحيحة على البدائل الأربعة توزيعاً متوازناً.</p></div>
-        </div>
-        <p class="pr-src">المصدر: التقييم الفردي لِلمياء الجربوع، ملف التكليف الجماعي، صفحة 22.</p>
-      </article>
-
-      <article class="glass pr">
-        <span class="pr-k">2</span>
-        <h3>تقويم الأقران</h3>
-        <h4>الملاحظات التي قدّمتُها لزميلاتي</h4>
-        <p>قدّمت ملاحظتي على العمل المشترك مستندة إلى دليل محدد من الأداة (عدد الفقرات وموضع الإجابة الصحيحة)، مع مقترح عملي للتعديل. وتوليت مع البتول القحطاني التحكيم والتعديل في ضوئه، فراجعنا ملاحظات المحكمات فقرة فقرة، وحددنا ما يُنفَّذ وما لا يُنفَّذ مع مسوغه.</p>
-        <h4>الملاحظات التي استلمناها</h4>
-        <ul class="pr-list">
-          <li><b>ثلاث زميلات محكّمات من الشعبة:</b> إعادة تصنيف بعض الفقرات وفق المستوى المعرفي الحقيقي، وأربعة بدائل لكل سؤال، ورأس واضح لكل مجموعة أسئلة، وتنويع الأنماط.</li>
-          <li><b>معلمتان للصفوف الأولية:</b> مناسبة الأسئلة لطالبات الصف الثالث، واستبدال «المغزى» بـ«الفكرة الرئيسة»، وسؤال تذكّري مباشر.</li>
-          <li><b>محكّمة خارجية متخصصة في المناهج وطرق التدريس:</b> خطأ في مفتاح التصحيح للفقرتين 1 و3، وإعادة ترميز الفقرات وفق العملية المعرفية الحقيقية، ومحك لقبول العناوين المختلفة.</li>
-        </ul>
-        <p class="pr-src">التزاماً بسرية معلومات الأقران، ذُكرت الزميلات المحكّمات دون أسمائهن. المصدر: ملف التكليف الجماعي، الصفحات 12–15.</p>
-      </article>
-
-      <article class="glass pr">
-        <span class="pr-k">3</span>
-        <h3>أمثلة من التغذية الراجعة التطويرية</h3>
-        <div class="fb-pair">
-          <div class="fb bad"><b>صياغة غير مهنية (مثال توضيحي)</b><p>«الأسئلة متكررة الإجابات وضعيفة.»</p></div>
-          <div class="fb good"><b>الصياغة التي قدّمتها</b><p>«الإجابة الصحيحة هي (ب) في سبعة من تسعة أسئلة اختيار من متعدد، والأفضل توزيعها على البدائل حتى لا تخمّن الطالبة.»</p></div>
-        </div>
-        <p>وتعلمت من التغذية الراجعة التي قدّمتها زميلاتي في المجموعة النمطَ نفسه: تحديد موضع الملاحظة، وبيان أثرها، واقتراح البديل. ومن أمثلتها:</p>
-        <ul class="pr-list">
-          <li>«الفقرة 5 تسأل عن ضد كلمة «أقلعت»، والكلمة غير موجودة في نص الفهم؛ فإما أن نضيف إلى النص جملة فيها هذه الكلمة، أو نختار كلمة من النص.»</li>
-          <li>«معامل تمييز الفقرة 4 صفر، والأفضل مراجعة بدائلها؛ لأن البديل الصحيح أوضح من غيره.»</li>
-        </ul>
-        <p class="pr-src">المصدر: ملف التكليف الجماعي، الصفحتان 22–23.</p>
-      </article>
-    </div>
-
-    <article class="glass pr pr-wide">
-      <span class="pr-k">4</span>
-      <h3>تطوير الأداة: مقارنة قبل التعديل وبعده</h3>
-      <p class="pr-d">سجل بالملاحظات التي أُخذ بها، وكيف انعكست على الاختبار، ومصدر كل ملاحظة.</p>
-      <div class="tbl-wrap">
-        <table class="pr-table">
-          <thead><tr><th>الموضع</th><th>قبل التعديل</th><th>بعد التعديل</th><th>مصدر الملاحظة</th></tr></thead>
-          <tbody>
-              <tr><td>نص الفهم</td><td>الفقرة 5 تسأل عن ضد «أقلعت»، والكلمة لا ترد في النص.</td><td>أضيفت جملة: «وبعد قليل أقلعت الطائرة، فأطلّ عادل من النافذة يودّع مدينته».</td><td><span class="src">تقييم فردي: ريناد فلمبان</span></td></tr>
-              <tr><td>بدائل الاختيار من متعدد</td><td>ثلاثة بدائل، والإجابة الصحيحة (ب) في سبع فقرات من تسع.</td><td>أربعة بدائل لكل فقرة، والإجابات الصحيحة موزعة على البدائل الأربعة.</td><td><span class="src">تقييمي الفردي، ومحكّمة زميلة</span></td></tr>
-              <tr><td>الفقرة 1</td><td>من الذي دخل حاملاً تذاكر السفر؟</td><td>ماذا كان الوالد يحمل في يده؟</td><td><span class="src">معلمة صفوف أولية</span></td></tr>
-              <tr><td>الفقرة 2</td><td>لماذا قام عادل عن مقعده؟ وإجابتها صريحة في النص مع تصنيفها تطبيقاً.</td><td>ما الصفة التي نستنتجها من تصرف عادل مع المرأة؟ في مستوى التحليل.</td><td><span class="src">المحكّمة الخارجية</span></td></tr>
-              <tr><td>الفقرة 3</td><td>تذكّر: قدّم عادل المساعدة للمرأة في ...؟</td><td>تحليل: أيّ الأحداث الآتية وقع أولاً؟</td><td><span class="src">تقييم فردي: إيمان أبوزاهرة</span></td></tr>
-              <tr><td>الفقرة 4</td><td>«المغزى من النص»، ومشتتات بعيدة عن الإجابة، ومعامل تمييز صفري.</td><td>«الفكرة الرئيسة في النص هي:»، ومشتتات من تفاصيل النص.</td><td><span class="src">معلمتا الصفوف الأولية، وتقييم فردي: البتول القحطاني</span></td></tr>
-              <tr><td>الفقرة 6</td><td>ضعي عنواناً مناسباً للنص، ومعيار قبول الإجابات المختلفة غير محدد.</td><td>عنوان مع ذكر سبب اختياره، ومحك يقبل كل عنوان يعكس الحدث الرئيس أو قيمة المساعدة.</td><td><span class="src">المحكّمة الخارجية</span></td></tr>
-              <tr><td>الفقرة 7</td><td>مصنفة في مستوى التحليل.</td><td>صُنفت في مستوى المعرفة؛ لأنها تقيس التمييز بين اللام الشمسية والقمرية.</td><td><span class="src">محكّمة زميلة</span></td></tr>
-              <tr><td>الفقرة 8</td><td>تصويب همزة الوصل في «إستقر».</td><td>الكلمة التي بها مدّ بالألف.</td><td><span class="src">معلمة صفوف أولية</span></td></tr>
-              <tr><td>الفقرة 10</td><td>الإجابة «عا / دِ / لْ»، والبدائل تحتمل الالتباس.</td><td>الإجابة «عا / دِلْ» على طريقة الكتاب، وضُبطت حركات الكلمة والبدائل.</td><td><span class="src">المحكّمة الخارجية</span></td></tr>
-              <tr><td>الفقرة 14</td><td>إكمال سهل تصح فيه الواو (معامل صعوبة 0.90).</td><td>اختيار بين الواو وثم وأو والفاء، بجملة تتطلب تمييزاً أدق.</td><td><span class="src">تقييم فردي: ديمة الجهيمان</span></td></tr>
-              <tr><td>الأهداف</td><td>مكتوبة بصيغة المذكر، ومصنفة في ثلاثة مستويات فقط.</td><td>موحدة بصيغة المؤنث، ومربوطة بمستويات بلوم.</td><td><span class="src">تقييم فردي: أحلام العتين</span></td></tr>
-              <tr><td>تنسيق ورقة الاختبار</td><td>مجموعات الأسئلة متتابعة، والجملة في سطر السؤال نفسه.</td><td>رأس واضح لكل مجموعة، والجملة في سطر مستقل، وأسطر واضحة للخط.</td><td><span class="src">محكّمة زميلة</span></td></tr>
-              <tr><td>تصحيح الخط</td><td>أربعة معايير دقيقة دون تدريب للمصححات.</td><td>تدريب المصححات على نماذج أداء لكل مستوى من مستويات الروبرك.</td><td><span class="src">المحكّمة الخارجية</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h4 class="pr-h">ملاحظات لم تُنفَّذ، ومسوغاتها</h4>
-      <div class="tbl-wrap">
-        <table class="pr-table">
-          <thead><tr><th>الملاحظة</th><th>مصدرها</th><th>مسوغ عدم التنفيذ</th></tr></thead>
-          <tbody>
-              <tr><td>عبارات الصواب والخطأ</td><td><span class="src">محكّمة زميلة</span></td><td>الاختيار من متعدد بأربعة بدائل يقلل التخمين، واحتمال التخمين في الصواب والخطأ النصف.</td></tr>
-              <tr><td>سؤال تقويم تصرف عادل</td><td><span class="src">المحكّمة الخارجية</span></td><td>حفاظاً على عدد الفقرات وزمن الاختبار؛ والفقرتان 2 و6 تقيسان الاستنتاج والتعليل.</td></tr>
-              <tr><td>إبقاء فقرة تصويب همزة الوصل</td><td><span class="src">المحكّمة الخارجية</span></td><td>أُخذ برأي معلمتي الصفوف الأولية بأن الطالبات لم يتناولن تفاصيل التمييز بين الهمزتين.</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="pr-src">المصدر: ملف التكليف الجماعي، الصفحات 15 و22–29.</p>
-    </article>
-
-    <article class="glass pr pr-wide pr-refl">
-      <span class="pr-k">5</span>
-      <h3>تعليق تأملي موجز</h3>
-      <p>تعلمت من تنوع مصادر التغذية الراجعة أن كل منظور يكشف جانباً من الأداة: ركزت الزميلات المحكّمات على دقة التصنيف وفق مستويات بلوم، وركزت معلمتا الصفوف الأولية على مناسبة الأسئلة لعمر الطالبات، وكشفت المحكّمة الخارجية خطأً في مفتاح التصحيح لم ننتبه له. وأخذنا من الملاحظات ما تؤيده الأدلة؛ فقد وازنّا بين المقترحات بالأدلة، مثل زمن الاختبار وعدد فقراته واحتمال التخمين، ووثّقنا مسوغ كل قرار.</p>
-      <div class="rq">
-        <b>ما مدى التزامي بالموضوعية والمسؤولية المهنية عند تقييمي لعملي وعمل زميلاتي؟ وما الدليل على ذلك؟</b>
-        <p>حرصت على أن تستند أحكامي إلى أدلة محددة من الأداة بدل الانطباعات العامة؛ فحين لاحظت تكرار البديل (ب) ذكرت عدد الفقرات وموضعها واقترحت البديل. وطبقت المعيار نفسه على عملي؛ فتحليل المحتوى الذي شاركت فيه خضع للتقييم والتعديل كغيره. والتزمت بالأمانة في عرض النتائج، فأوضحت أن تجربة الاختبار اقتصرت على عينة صغيرة لا تسمح بحساب معامل ثبات مستقر، وبالسرية؛ فاكتفيت في هذا الملف بعرض نتائج التجربة دون أوراق إجابات المتعلمين، وذكرت الزميلات المحكّمات دون أسمائهن.</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section id="reflection" class="block">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="no">07 · تأملاتي</div><h2>تأملاتي في رحلة المقرر</h2></div>
-      <p>كل تأملاتي في مكان واحد: تأمل بعد كل محاضرة، وتأمل في كل عمل، ووقفات مع تجربتي في الاختبارات، ثم التأمل الختامي.</p>
-    </div>
-    <div class="tabs rtabs" role="tablist" aria-label="تأملاتي">
-      <button role="tab" id="rt-lec" aria-selected="true" aria-controls="rp-lec">تأملات المحاضرات العشر</button>
-      <button role="tab" id="rt-works" aria-selected="false" aria-controls="rp-works">تأملات الأعمال</button>
-      <button role="tab" id="rt-exams" aria-selected="false" aria-controls="rp-exams">تجربتي مع الاختبارات</button>
-      <button role="tab" id="rt-final" aria-selected="false" aria-controls="rp-final">التأمل الختامي</button>
-    </div>
-
-    <div class="panel" role="tabpanel" id="rp-lec" aria-labelledby="rt-lec">
-      <p class="hint">تأمل بعد كل محاضرة، على ضوء أسئلة التأمل في وصف النشاط: قبل التعلم، وأثناءه، وبعده، مع ربط كل محاضرة بعملي وبنواتج تعلم المقرر. انقري أي محاضرة لفتح تأملها.</p>
-    <div class="clo-key" aria-label="نواتج تعلم المقرر">
-      <span><i class="bg-mint">1</i>التمييز بين المفاهيم والأنواع والخصائص والأدوار الأساسية لتقييم وتقويم التعلم</span>
-      <span><i class="bg-sky">2</i>شرح أساليب التقويم المتنوعة وكيفية توظيفها في تقييم ودعم التعلم</span>
-      <span><i class="bg-lilac">3</i>تصميم أدوات تقييم هادفة لقياس نتائج التعلم بناءً على التغذية الراجعة وبيانات التعلم</span>
-      <span><i class="bg-peach">4</i>الالتزام بالقواعد والمسؤوليات المهنية في التقييم والتقويم</span>
-    </div>
-    <div class="lecs">
-      <details class="lec glass" open>
-        <summary><span class="lec-n">1</span><span class="lec-t">مقدمة في تقييم التعلم وتقويمه</span><span class="lec-chips"><span class="clo bg-mint" title="التمييز بين المفاهيم والأنواع">ناتج 1</span><span class="feel">وضوح</span></span></summary>
-        <div class="lec-body">
-          <div class="lb q1"><h5>قبل المحاضرة</h5><p>كنت أستخدم القياس والتقييم والتقويم في عملي كثيراً، وأحياناً بمعانٍ متقاربة، قبل أن أقف في هذه المحاضرة عند الحدود الدقيقة بينها.</p></div>
-          <div class="lb q2"><h5>ما لفت انتباهي</h5><p>العلاقة بين المصطلحات علاقة في اتجاه واحد: كل تقويم يسبقه قياس وتقييم؛ فالقياس كمّي، والتقييم وصف كيفي، والتقويم حكم يتبعه قرار وعلاج. واستوقفني أن الاختبار التحصيلي وحده أداة قياس، ويحتاج إلى ما بعده ليصبح تقويماً.</p></div>
-          <div class="lb q3"><h5>ما اكتسبته</h5><p>أنواع التقويم الأربعة (القبلي، والبنائي، والتشخيصي، والختامي)، ووظائف تقييم التعلم وتقويمه، ومدخل النظم بعناصره: المدخلات، والعمليات، والمخرجات، والتغذية الراجعة، وبيئة النظام، والأخطاء المحتملة في عملية التقويم.</p></div>
-          <div class="lb q4 wide"><h5>الربط بي وبعملي</h5><p>تتعامل وكالة التعليم الخاص بوصفها جهة رقابية مع نتائج قياس كثيرة. ودورنا يكتمل حين ننتقل من الأرقام إلى حكم مبني على معايير، ثم إلى قرار تحسين. ومدخل النظم يعينني على النظر إلى المدرسة الخاصة نظاماً متكاملاً: مدخلاته من معلمين ومبانٍ وموارد، ومخرجاته نواتج التعلم.</p></div>
-          <div class="lb q5"><h5>كيف أوظفه</h5><p>أميّز عند صياغة السياسات والمؤشرات بين أداة القياس، والحكم، والقرار المترتب عليه، وأحرص على أن يُبنى كل قرار رقابي على حكم واضح المعايير.</p></div>
-          <div class="lb q6"><h5>ما زلت أحتاج إلى التعمق فيه</h5><p>التعمق في مصادر الخطأ في القياس وطرق ضبطها عملياً.</p></div>
-          <div class="lb q7"><h5>نصيحتي لنفسي</h5><p>«دقة المصطلح بداية دقة القرار.»</p></div>
-          <div class="lec-ref"><b>المرجع</b><ul><li>الدوسري، راشد حماد. (2022). القياس والتقويم التربوي الحديث: مبادئ وتطبيقات وقضايا معاصرة (ط2). دار الفكر.</li></ul></div>
-        </div>
-      </details>
-      <details class="lec glass">
-        <summary><span class="lec-n">2</span><span class="lec-t">شروط وخصائص التقويم الفعال ومراحله العامة</span><span class="lec-chips"><span class="clo bg-mint" title="التمييز بين المفاهيم والأنواع">ناتج 1</span><span class="clo bg-sky" title="أساليب التقويم وتوظيفها">ناتج 2</span><span class="feel">حماس</span></span></summary>
-        <div class="lec-body">
-          <div class="lb q1"><h5>قبل المحاضرة</h5><p>عرفت من خبرتي في تحكيم الحقائب التدريبية أن للتقويم الجيد شروطاً، وتوقعت أن تكون المحاضرة تذكيراً بها.</p></div>
-          <div class="lb q2"><h5>ما لفت انتباهي</h5><p>التمييز بين التقييم من أجل التعلم، والتقييم كتعلم، وتقييم التعلم، والتصميم العكسي الذي يبدأ بالنواتج المنشودة ثم أدلة تحققها ثم الأنشطة. واستوقفني سؤال المحاضرة: «هل شعرت يوماً أنك لم تحصل على الدرجة التي تستحقها؟»؛ إذ عشته لاحقاً في الاختبار القصير الأول.</p></div>
-          <div class="lb q3"><h5>ما اكتسبته</h5><p>شروط التقويم الناجح: النفعية، والقابلية للتنفيذ، والملاءمة، والدقة. وخصائص أدوات التقويم: الصدق، والثبات، والموضوعية، والعملية. ومراحل عملية التقويم، والنموذج الرباعي (التخطيط، والتنفيذ، والتحقق، والتصرف)، ونموذج كيركباتريك بمستوياته الأربعة: رد الفعل، والتعلم، والسلوك، والنتائج.</p></div>
-          <div class="lb q4 wide"><h5>الربط بي وبعملي</h5><p>ختمت المحاضرة بنقاش في المنتدى عن توظيف التصميم التعليمي في مهمة تقييم، وهو العمل الثاني في هذا الملف. ويأتي نموذج كيركباتريك مكمّلاً لما كتبته عن تقييم برامج تدريب معلمات رياض الأطفال؛ فأثر التدريب يظهر في تغيّر السلوك داخل الميدان، ويتجاوز رضا المتدربات عنه.</p></div>
-          <div class="lb q5"><h5>كيف أوظفه</h5><p>أختبر أي أداة رقابية قبل اعتمادها بشرطي النفعية والقابلية للتنفيذ: هل تقدم معلومة تبني قراراً؟ وهل يمكن تطبيقها على مستوى القطاع بكلفة وجهد معقولين؟</p></div>
-          <div class="lb q6"><h5>ما زلت أحتاج إلى التعمق فيه</h5><p>أساليب عملية لقياس المستوى الرابع في نموذج كيركباتريك، وهو أثر التدريب في النتائج.</p></div>
-          <div class="lb q7"><h5>نصيحتي لنفسي</h5><p>«أبدأ دائماً من السؤال: ما القرار الذي سيبنى على هذا التقويم؟»</p></div>
-          <div class="lec-ref"><b>المرجع</b><ul><li>زيتون، حسن حسين. (1428هـ). أصول التقويم والقياس التربوي: المفهومات والتطبيقات. الدار الصولتية للتربية.</li></ul></div>
-        </div>
-      </details>
-      <details class="lec glass">
-        <summary><span class="lec-n">3</span><span class="lec-t">الأهداف ومخرجات التعلم محوراً لعملية التقويم</span><span class="lec-chips"><span class="clo bg-mint" title="التمييز بين المفاهيم والأنواع">ناتج 1</span><span class="clo bg-lilac" title="تصميم أدوات تقييم هادفة">ناتج 3</span><span class="feel">تحدٍّ</span></span></summary>
-        <div class="lec-body">
-          <div class="lb q1"><h5>قبل المحاضرة</h5><p>صغت أهدافاً ومعايير كثيرة في عملي، وكنت أظن أن صياغة الهدف السلوكي مهارة أتقنتها.</p></div>
-          <div class="lb q2"><h5>ما لفت انتباهي</h5><p>الهدف السلوكي وصف لسلوك متوقع قابل للملاحظة والقياس، وفعل الهدف هو مفتاح قياسه. ووسيلة تقويم واحدة تعجز عن تقويم جميع الأهداف؛ فلكل مجال أدواته: الاختبارات للمعرفي، والملاحظة وبطاقاتها للمهاري، والملاحظة والمقاييس للوجداني.</p></div>
-          <div class="lb q3"><h5>ما اكتسبته</h5><p>مستويات الأهداف من العامة إلى السلوكية، وقواعد صياغتها كنواتج تعلم، وخطوات تحليل المحتوى، وتصنيف بلوم المعدّل للمجال المعرفي، وتصنيفات المجالين المهاري والوجداني، وتخطيط وسائل التقويم في خطة واحدة مع الأهداف وطرق التدريس.</p></div>
-          <div class="lb q4 wide"><h5>الربط بي وبعملي</h5><p>عادت إليّ هذه المحاضرة بقوة حين قرأت في الاختبار القصير «أن يعرف الطالب» دون شدة، فحكمت بأنه هدف غير قابل للقياس، والمقصود «أن يُعرِّف». وطبقتها حين صغنا 62 هدفاً سلوكياً للاختبار التحصيلي. وهي حاضرة في عملي كلما صغت معياراً أو مؤشراً، كما في أداة تقييم الأداء الوظيفي لمعلمات رياض الأطفال.</p></div>
-          <div class="lb q5"><h5>كيف أوظفه</h5><p>أراجع أفعال كل معيار أو مؤشر أصوغه، وأضبط بالشكل كل كلمة يتغير معناها بغيابه، وأتحقق من أن لكل هدف أداة تقويم تناسب مجاله.</p></div>
-          <div class="lb q6"><h5>ما زلت أحتاج إلى التعمق فيه</h5><p>التدرب أكثر على صياغة نواتج المجال الوجداني بأفعال قابلة للملاحظة.</p></div>
-          <div class="lb q7"><h5>نصيحتي لنفسي</h5><p>«الهدف الواضح نصف أداة التقويم.»</p></div>
-          <div class="lec-ref"><b>المرجع</b><ul><li>أبو علام، رجاء محمود. (2024). تقويم التعلم. دار المسيرة.</li></ul></div>
-        </div>
-      </details>
-      <details class="lec glass">
-        <summary><span class="lec-n">4</span><span class="lec-t">ملفات الإنجاز الإلكترونية</span><span class="lec-chips"><span class="clo bg-sky" title="أساليب التقويم وتوظيفها">ناتج 2</span><span class="clo bg-peach" title="المسؤوليات المهنية">ناتج 4</span><span class="feel">شغف</span></span></summary>
-        <div class="lec-body">
-          <div class="lb q1"><h5>قبل المحاضرة</h5><p>عرفت ملف الإنجاز وثيقة تجمع الأعمال، وأعددت ملفات ورقية في مراحل سابقة من عملي.</p></div>
-          <div class="lb q2"><h5>ما لفت انتباهي</h5><p>لملف الإنجاز صفتان متلازمتان: الانتقائية والتأمل، والتركيز فيه على النوع قبل الكم. وأعجبتني عبارة المحاضرة إن الملف يُعدّ «لمساعدتك على فهم نفسك».</p></div>
-          <div class="lb q3"><h5>ما اكتسبته</h5><p>مفهوم ملفات الإنجاز الإلكترونية وفوائدها، ومكوناتها المشتركة (المعايير، وأعمال صاحب الملف، والتأملات الفكرية، والتقييم)، وأنواعها، ومراحل إعدادها، ومعايير تقويمها، وصعوبات بنائها.</p></div>
-          <div class="lb q4 wide"><h5>الربط بي وبعملي</h5><p>هذا الموقع نفسه ثمرة المحاضرة. وفكرة الشواهد الموثقة رقمياً قريبة من مبادرة التوثيق الرقمي لامتثال المباني التي اقترحتها في عملي؛ فكلاهما يقوم على دليل موثق يُبنى عليه حكم موضوعي. وهي تذكّرني كذلك بسجلات متابعة تقدم الطفل في منهج مونتيسوري، حيث يُقرأ النمو من تراكم الشواهد.</p></div>
-          <div class="lb q5"><h5>كيف أوظفه</h5><p>أوظف منطق الانتقائية والتأمل في توثيق أعمالي المهنية، وأقترح الشواهد الرقمية أساساً للمتابعة الرقابية بدل الاعتماد على التقارير الوصفية وحدها.</p></div>
-          <div class="lb q6"><h5>ما زلت أحتاج إلى التعمق فيه</h5><p>معايير اختيار الشواهد الأكثر دلالة حين تكثر الأعمال.</p></div>
-          <div class="lb q7"><h5>نصيحتي لنفسي</h5><p>«أوثّق وأتأمل أولاً بأول طوال الرحلة.»</p></div>
-          <div class="lec-ref"><b>المرجع</b><ul><li>خليل، حنان. (2017). التقويم الإلكتروني (ط1). دار المسيرة للنشر والتوزيع.</li></ul></div>
-        </div>
-      </details>
-      <details class="lec glass">
-        <summary><span class="lec-n">5</span><span class="lec-t">أساليب تقييم مخرجات التعلم المعرفية: الاختبارات التحصيلية</span><span class="lec-chips"><span class="clo bg-lilac" title="تصميم أدوات تقييم هادفة">ناتج 3</span><span class="feel">رضا</span></span></summary>
-        <div class="lec-body">
-          <div class="lb q1"><h5>قبل المحاضرة</h5><p>كنت دائماً في موقع من يُعدّ سياسات التقييم ومعاييره، وقلّما أكون في موقع من يبني الاختبار نفسه.</p></div>
-          <div class="lb q2"><h5>ما لفت انتباهي</h5><p>الخطوات السبع لتصميم الاختبار التحصيلي: تحديد المحتوى والأهداف، وإعداد جدول المواصفات وتحديد الوزن النسبي، واختيار نوع الأسئلة، وإعداد مفتاح التصحيح، والمراجعة والتحكيم، والتجريب، والتطبيق الفعلي.</p></div>
-          <div class="lb q3"><h5>ما اكتسبته</h5><p>أنواع الأسئلة (الاستدعاء بنوعيه، والإكمال، والتعرف بأشكاله) ومزايا كل نوع وعيوبه ومتى يستخدم، وأفضل الممارسات في صياغة الاختيار من متعدد والصواب والخطأ والمطابقة والمقال، وأهمية مفتاح التصحيح في اتساق التقدير.</p></div>
-          <div class="lb q4 wide"><h5>الربط بي وبعملي</h5><p>هذه المحاضرة هي الأساس النظري للعمل الأول في هذا الملف؛ فقد بنينا الاختبار التحصيلي بخطواتها، وكشفت لنا خطوة التجريب ما لم تكشفه المراجعة. وفي عملي على معالجة التضخم في درجات المدارس الأهلية، أدركت أن جزءاً من الحل يبدأ من بناء الاختبار نفسه: جدول مواصفات متوازن، ومفتاح تصحيح واضح يضمن اتساق التقدير.</p></div>
-          <div class="lb q5"><h5>كيف أوظفه</h5><p>أضمّن أي مقترح لمعالجة التضخم معايير لجودة الاختبارات المدرسية، مثل وجود جدول مواصفات ومفتاح تصحيح معتمد.</p></div>
-          <div class="lb q6"><h5>ما زلت أحتاج إلى التعمق فيه</h5><p>التعمق في تحليل الفقرات إحصائياً على عينات أكبر.</p></div>
-          <div class="lb q7"><h5>نصيحتي لنفسي</h5><p>«الاختبار الجيد يُبنى قبل أن يُكتب سؤاله الأول.»</p></div>
-          
-        </div>
-      </details>
-      <details class="lec glass">
-        <summary><span class="lec-n">6</span><span class="lec-t">تصميم أدوات تقويم المجال المهاري (تقويم الأداء) والمجال الوجداني</span><span class="lec-chips"><span class="clo bg-sky" title="أساليب التقويم وتوظيفها">ناتج 2</span><span class="clo bg-lilac" title="تصميم أدوات تقييم هادفة">ناتج 3</span><span class="feel">حماس</span></span></summary>
-        <div class="lec-body">
-          <div class="lb q1"><h5>قبل المحاضرة</h5><p>أعددت أدوات لتقييم أداء المعلمات، وتوقعت أن تضيف المحاضرة تنظيماً لما أعرفه عملياً.</p></div>
-          <div class="lb q2"><h5>ما لفت انتباهي</h5><p>تقويم الأداء مباشر في طبيعته، يقيس قدرة المتعلم على تطبيق ما تعلمه في مواقف واقعية. وفي المجال الوجداني استوقفتني قاعدة الفصل بين السلوك الملاحظ وتفسيره، وتأجيل التفسير إلى ما بعد جمع البيانات.</p></div>
-          <div class="lb q3"><h5>ما اكتسبته</h5><p>أنواع اختبارات الأداء وتصنيفها بحسب واقعية الموقف، وخطوات تصميم تقويم الأداء وتطوير معاييره، والأدوات: قوائم الرصد، وسلالم التقدير، ونماذج التقويم الكلية والتحليلية. وفي المجال الوجداني: أساليب التقرير الذاتي، ومقياس ليكرت، والملاحظة، والأدوات الرقمية لقياس المهارات الاجتماعية والعاطفية.</p></div>
-          <div class="lb q4 wide"><h5>الربط بي وبعملي</h5><p>أعددت أداة تقييم الأداء الوظيفي لمعلمات رياض الأطفال وسلم تقديرها، وأداة التقييم الذاتي الشامل لجودة التعليم في الطفولة المبكرة؛ فمنحتني المحاضرة تفسيراً علمياً لقرارات اتخذتها بالخبرة. وقاعدة فصل الملاحظة عن التفسير جوهرية في تقويم الأطفال الصغار، الذين يُقوَّمون بالملاحظة أكثر من الاختبار.</p></div>
-          <div class="lb q5"><h5>كيف أوظفه</h5><p>أراجع أدواتي السابقة في ضوء خطوات تطوير المعايير، وأفصل في أي بطاقة ملاحظة أعدها بين وصف السلوك والحكم عليه.</p></div>
-          <div class="lb q6"><h5>ما زلت أحتاج إلى التعمق فيه</h5><p>الأدوات الرقمية الحديثة لقياس المهارات الاجتماعية والعاطفية.</p></div>
-          <div class="lb q7"><h5>نصيحتي لنفسي</h5><p>«ما يُلاحَظ يُوصف أولاً، ثم يُفسَّر.»</p></div>
-          <div class="lec-ref"><b>المرجع</b><ul><li>أبو علام، رجاء محمود. (2024). تقويم التعلم. دار المسيرة.</li><li>OECD. (2024). Innovative tools for the direct assessment of social and emotional skills. OECD Publishing.</li></ul></div>
-        </div>
-      </details>
-      <details class="lec glass">
-        <summary><span class="lec-n">7</span><span class="lec-t">التقويم والاختبارات الإلكترونية: البناء والتكنولوجيا والذكاء الاصطناعي</span><span class="lec-chips"><span class="clo bg-sky" title="أساليب التقويم وتوظيفها">ناتج 2</span><span class="feel">فضول</span></span></summary>
-        <div class="lec-body">
-          <div class="lb q1"><h5>قبل المحاضرة</h5><p>استخدمت الاختبارات الإلكترونية أداة سريعة للتصحيح، وكانت صورتي عنها أقرب إلى الاختبار الورقي في شكل رقمي.</p></div>
-          <div class="lb q2"><h5>ما لفت انتباهي</h5><p>أجيال التقويم الإلكتروني الأربعة: التقويم الأساسي، ثم المتكيف، ثم المستمر، ثم التقويم الذكي بالذكاء الاصطناعي. وبنك الأسئلة منظومة متكاملة: تحليل وتخطيط، وتأليف ومراجعة، وتصنيف بالبيانات الوصفية، وتجريب وتحليل إحصائي، ثم تخزين واستخدام.</p></div>
-          <div class="lb q3"><h5>ما اكتسبته</h5><p>خصائص التقويم الإلكتروني وأساليبه وأدواته، ومراحل إعداد الاختبارات الإلكترونية، ومعايير جودة بنوك الأسئلة (الصدق، والثبات، والتمييز)، وتوليد الأسئلة بالذكاء الاصطناعي، وتحديات الأمن والنزاهة وحلول المصمم التعليمي لها.</p></div>
-          <div class="lb q4 wide"><h5>الربط بي وبعملي</h5><p>قولبنا اختبارنا التحصيلي في نماذج قوقل، فكان تطبيقاً للجيل الأول. ورأيت في الجيلين الثاني والرابع امتداداً لهدفي في تطوير نفسي، وهو رقمنة التقييم ليصبح أسهل وأوضح وأكثر موضوعية. وفي عملي، تتجه المتابعة الرقابية إلى المنصات الرقمية، مثل منصة مدارس سكور التي تربط الترخيص بالجودة.</p></div>
-          <div class="lb q5"><h5>كيف أوظفه</h5><p>أراعي عند اقتراح أي أداة رقمية للمتابعة معايير الجودة والأمن ذاتها التي تُراعى في بنوك الأسئلة.</p></div>
-          <div class="lb q6"><h5>ما زلت أحتاج إلى التعمق فيه</h5><p>الضوابط الأخلاقية لتوظيف الذكاء الاصطناعي في توليد الأسئلة وتصحيحها.</p></div>
-          <div class="lb q7"><h5>نصيحتي لنفسي</h5><p>«التقنية في خدمة جودة التقويم، والجودة أولاً.»</p></div>
-          <div class="lec-ref"><b>المرجع</b><ul><li>خليل، حنان. (2017). التقويم الإلكتروني (ط1). دار المسيرة للنشر والتوزيع.</li></ul></div>
-        </div>
-      </details>
-      <details class="lec glass">
-        <summary><span class="lec-n">8</span><span class="lec-t">قراءة: بناء أدوات التقويم (مقاييس الأداء) واستخدامها لتعزيز أداء الطلبة</span><span class="lec-chips"><span class="clo bg-lilac" title="تصميم أدوات تقييم هادفة">ناتج 3</span><span class="feel">إلهام</span></span></summary>
-        <div class="lec-body">
-          <div class="lb q1"><h5>قبل المحاضرة</h5><p>بنيت سلالم تقدير في عملي، وكنت أبدأ عادة بتحديد المستويات ثم أكتب الواصفات.</p></div>
-          <div class="lb q2"><h5>ما لفت انتباهي</h5><p>تصنيف ويغنز وماكتاي للمعايير في أربع فئات: المحتوى، والعملية، والجودة، والتأثير. وأسعدني أن أحد أمثلة القراءة مهمة «زيارة حديقة الحيوان» لصف رياض الأطفال، وهو الميدان الذي عملت فيه سنوات.</p></div>
-          <div class="lb q3"><h5>ما اكتسبته</h5><p>قوائم الأداء المعيارية وإمكان إضافة أعمدة للتقويم الذاتي وتقويم الزملاء، والفرق بين نماذج التقويم الكلية والتحليلية، واختيار الأداة بحسب الغرض، وخطوات بناء سلم التقدير بدءاً من وصف أعلى مستويات الأداء، والاستعانة بنماذج من أعمال الطلبة.</p></div>
-          <div class="lb q4 wide"><h5>الربط بي وبعملي</h5><p>اتصلت القراءة مباشرة بمشاركتي في إعداد روبرك المفاضلة بين المدارس الأهلية لاستحقاق الإعانة؛ فعدالة المفاضلة تتطلب معايير واضحة وواصفات قابلة للملاحظة. وهي مرجعي في تكليف تصميم سلم التقدير القادم في هذا المقرر.</p></div>
-          <div class="lb q5"><h5>كيف أوظفه</h5><p>أبدأ أي سلم تقدير أعدّه بوصف الأداء المتميز، وأصنّف معاييره في الفئات الأربع لأتحقق من شمولها، وأضيف عموداً للتقويم الذاتي حين يناسب الغرض.</p></div>
-          <div class="lb q6"><h5>ما زلت أحتاج إلى التعمق فيه</h5><p>التدرب على معايرة السلم بنماذج من الأعمال الفعلية قبل اعتماده.</p></div>
-          <div class="lb q7"><h5>نصيحتي لنفسي</h5><p>«السلم العادل يصف الأداء بدقة، فيتجاوز مجرد تسميته.»</p></div>
-          <div class="lec-ref"><b>المرجع</b><ul><li>ماكتاي، جاي؛ دوبيت، كريستينا جيه؛ كاربو، إريك إم. (2024). تصميم مهام ومشاريع أداء حقيقية: أدوات التعلم والتقويم الهادف (ترجمة مكتب التربية العربي لدول الخليج). الفصل الرابع.</li></ul></div>
-        </div>
-      </details>
-      <details class="lec glass">
-        <summary><span class="lec-n">9</span><span class="lec-t">التقويم الموجّه بالبيانات وتحسين التعلم في العصر الرقمي</span><span class="lec-chips"><span class="clo bg-sky" title="أساليب التقويم وتوظيفها">ناتج 2</span><span class="clo bg-lilac" title="تصميم أدوات تقييم هادفة">ناتج 3</span><span class="feel">إلهام</span></span></summary>
-        <div class="lec-body">
-          <div class="lb q1"><h5>قبل المحاضرة</h5><p>أتعامل في عملي مع لوحات مؤشرات وبيانات أداء على مستوى القطاع، وتوقعت أن تتناول المحاضرة التحليل الإحصائي.</p></div>
-          <div class="lb q2"><h5>ما لفت انتباهي</h5><p>قصة المعلمة سارة التي غيّرت طريقة تقييمها لا ما تدرّسه، فتغيّر تعلم طلابها. والتقويم أداة للتعلم قبل أن يكون أداة للحكم، وله أبعاد خمسة يؤثر فيها: المعرفي، والتأملي الذاتي، والعاطفي والدافعية، والاجتماعي، والمهاري.</p></div>
-          <div class="lb q3"><h5>ما اكتسبته</h5><p>مستويات البعد المعرفي وفق تصنيف بلوم، ومهارات التنظيم الذاتي، وكيف يدعم التقويم الجيد كل بعد، والانتقال من بيانات اختبار قصير إلى قرار صفي، واستخدام بطاقة الخروج (3-2-1).</p></div>
-          <div class="lb q4 wide"><h5>الربط بي وبعملي</h5><p>ينسجم هذا تماماً مع متابعة المدارس الأولى بالتحسين، وهي من صميم عمل وكالة التعليم الخاص؛ فلوحة المؤشرات قيمتها في القرار الذي تقود إليه، كما قادت بيانات الاختبار القصير إلى قرار صفي في المحاضرة.</p></div>
-          <div class="lb q5"><h5>كيف أوظفه</h5><p>أحرص في أي لوحة مؤشرات أشارك في إعدادها أن يقابل كل مؤشر سؤالٌ واضح: ما القرار الذي يبنى عليه؟ ومن يتخذه؟</p></div>
-          <div class="lb q6"><h5>ما زلت أحتاج إلى التعمق فيه</h5><p>أساليب تحويل بيانات القطاع إلى توصيات قابلة للتنفيذ على مستوى المدرسة.</p></div>
-          <div class="lb q7"><h5>نصيحتي لنفسي</h5><p>«البيانات تبدأ قيمتها حين تتحول إلى قرار.»</p></div>
-          
-        </div>
-      </details>
-      <details class="lec glass">
-        <summary><span class="lec-n">10</span><span class="lec-t">التقييم واسع النطاق والتقييمات الدولية لنتائج تعلم الطلاب</span><span class="lec-chips"><span class="clo bg-mint" title="التمييز بين المفاهيم والأنواع">ناتج 1</span><span class="clo bg-peach" title="المسؤوليات المهنية">ناتج 4</span><span class="feel">اعتزاز</span></span></summary>
-        <div class="lec-body">
-          <div class="lb q1"><h5>قبل المحاضرة</h5><p>هذا الموضوع الأقرب إلى عملي؛ فنتائج اختبارات «نافس» للمدارس الخاصة جزء من متابعتنا، وأُرشحت لإعداد عرض جهتي في ورشة الاستعداد لاختبار PISA.</p></div>
-          <div class="lb q2"><h5>ما لفت انتباهي</h5><p>توصيات بوبام (1999) بأن يوازي تعزيزُ التعليم الصفي المساءلةَ التربوية في التقويم واسع النطاق، وضرورة ضبط جودته ونزاهته بالتقنيات الحديثة.</p></div>
-          <div class="lb q3"><h5>ما اكتسبته</h5><p>أغراض التقييم واسع النطاق (المساءلة، وتحديد نقاط القوة والضعف، وتوجيه السياسات والبرامج، والبحث)، وضبط جودته ونزاهته، والتقييمات الدولية: PISA لطلاب الخامسة عشرة، وTIMSS للصفين الرابع والثامن، وPIRLS للصف الرابع، وICILS للصف الثامن، وتأثيراتها في السياسات التعليمية.</p></div>
-          <div class="lb q4 wide"><h5>الربط بي وبعملي</h5><p>تعمل وكالة التعليم الخاص جهةً رقابية تمارس المساءلة حيث تضعف نواتج التعلم، ويمتد دورها في الاختبارات الوطنية إلى التهيئة والاستعداد والتوعية ومتابعة المدارس الأولى بالتحسين. وتصف توصيات بوبام هذا التوازن بين المساءلة ودعم التحسين بدقة. واستحضرت تمثيلي للوزارة في مجموعة عمل التعليم لمجموعة العشرين، حيث تُقرأ نتائج التقييمات الدولية مدخلاً لصنع السياسات.</p></div>
-          <div class="lb q5"><h5>كيف أوظفه</h5><p>أوظف أطر المحاضرة في إعداد عرض ورشة الاستعداد لاختبار PISA، وفي قراءة نتائج «نافس» على مستوى القطاع قراءةً تقود إلى دعم المدارس إلى جانب الحكم عليها.</p></div>
-          <div class="lb q6"><h5>ما زلت أحتاج إلى التعمق فيه</h5><p>منهجيات ربط نتائج التقييمات الدولية بقرارات السياسات على مستوى المدرسة.</p></div>
-          <div class="lb q7"><h5>نصيحتي لنفسي</h5><p>«المساءلة العادلة تبدأ من تقويم صادق، وتنتهي بدعم حقيقي.»</p></div>
-          
-        </div>
-      </details>
-    </div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="rp-works" aria-labelledby="rt-works" hidden>
-      <div class="wref">
-        <article class="glass wref-card"><a class="wref-tag" href="#work-test">العمل الأول · الاختبار التحصيلي</a>
-          <blockquote class="refl">
-          <h4>حين تُجرَّب الأداة قبل أن تُعتمد</h4>
-          <p>كان هذا التكليف رحلة ممتعة وجديدة عليّ؛ فقد اعتدت أن أكون في موقع المقيِّم، أُعدّ سياسات التقييم ومعاييره وأدواته، وجاء هذا التكليف ليضعني للمرة الأولى في موقع من يبني اختباراً تحصيلياً، ثم يجرّبه مباشرة على المتعلمين، ويكتشف الخلل فيه بنفسه. وبلغ الاختبار صورته النهائية بعد جولات متتالية من المراجعة والتعديل، قرّبته كل جولة منها خطوةً من الجودة التي نطمح إليها.</p>
-          <p>كشفت التجربة والمراجعة أخطاء لم تظهر لنا ونحن نُعدّ الاختبار على الورق: إجابات صحيحة تتكرر في بديل واحد، وسؤال عن كلمة لا ترد في النص، وفقرة لا تميّز بين المتعلمين، واختبار بصيغة المؤنث بين يدي طالب. ثم جاءت ملاحظات المحكمات فأعادتنا إلى الأداة مرة أخرى، نعدّل فيها فقرةً فقرة.</p>
-          <p>وخرجت من ذلك بأمر يمس صميم عملي؛ فقد اعتدت خلال مسيرتي أن أُعدّ الأدوات بمنأى عن التجربة الفعلية، بينما التجربة من أهم مبررات التعديل، وقد توجّه الأداة إلى مسار لم يكن متوقعاً عند تصميمها.</p>
-          <div class="sw">
-            <div><b>ما أعتز به</b><span>التنسيق بين ست عضوات وست محكّمات حتى خرج العمل متسقاً مع جدول المواصفات.</span></div>
-            <div><b>ما سأطوره</b><span>أن تمر كل أداة أعدها بمرحلة تجريب، ولو على عينة صغيرة، قبل اعتمادها.</span></div>
-          </div>
-        </blockquote>
-        </article>
-        <article class="glass wref-card"><a class="wref-tag" href="#work-forum">العمل الثاني · مشاركة المنتدى</a>
-          <blockquote class="refl">
-        <h4>تأملي: من الخطوات على الورق إلى الأداة في الميدان</h4>
-        <p>كتبت هذه المشاركة في بدايات المقرر، وانطلقت فيها من سياق أعرفه جيداً، وهو تقييم برامج تدريب معلمات رياض الأطفال. وجدت أن مراحل التصميم التعليمي التي أعرفها من تصميم الحقائب التدريبية تصلح أن تكون إطاراً للتقييم نفسه؛ فالتقييم في رأيي عملية منظمة غايتها التحسين، ترافق البرنامج من بدايته إلى نهايته.</p>
-        <p>وحين أعود إليها اليوم بعد بناء الاختبار التحصيلي، أجد أنني كتبت في مرحلة التطوير عبارة «التحقق من وضوحها» بسهولة، ثم عشتها لاحقاً بكل تفاصيلها: تحكيم، وتجربة، واكتشاف أخطاء لم أتوقعها. فما كتبته خطوةً واحدة في سطر، تبيّن أنه مرحلة كاملة تستحق وقتاً وجهداً.</p>
-        <p>كما علّمني قيد المئة كلمة أن أنتقي الجوهري، وأن أختصر دون أن أُخلّ بالفكرة.</p>
-        <div class="sw">
-          <div><b>ما أعتز به</b><span>ربط الإجابة بسياق عملي حقيقي، وتوزيع التطبيق على ما قبل التدريب وأثناءه وبعده لقياس التغير الفعلي.</span></div>
-          <div><b>ما سأطوره</b><span>أن أحدد لكل مرحلة مؤشرات قابلة للقياس، وأن أجعل التجريب الأولي للأدوات خطوة صريحة قبل تطبيقها.</span></div>
-        </div>
-      </blockquote>
-        </article>
-        <article class="glass wref-card"><a class="wref-tag" href="#work-rubric">العمل الثالث · الروبرك</a>
-          <blockquote class="refl">
-          <h4>ثلاثة سلالم تقدير، وثلاثة أسئلة مختلفة</h4>
-          <p>صممتُ قبل هذا المقرر سلّمَي تقدير في سياقين مهنيين: نموذج تقييم أداء معلمة رياض الأطفال وسلم تقديره ضمن الدليل الإرشادي لنظام تقييم أداء شاغلي الوظائف التعليمية بالتنسيق مع إدارة الموارد البشرية في الوزارة، ومعايير التقويم والاعتماد المدرسي لمدارس الطفولة المبكرة ورياض الأطفال ضمن الدليل الإجرائي للتقويم المدرسي الذاتي بالتنسيق مع هيئة تقويم التعليم والتدريب. وجاء روبرك رسالة الشكر ثالثها، فقرأت الثلاثة معاً بعين المقرر، فوجدت كل سلم يجيب عن سؤال مختلف: كيف تؤدي المعلمة؟ وكيف تعمل المدرسة؟ وكيف تتعلم الطالبة؟</p>
-        </blockquote>
-        <div class="tbl-wrap">
-          <table class="rb-table rb-cmp">
-            <thead><tr><th>الجانب</th><th>أداء معلمة رياض الأطفال</th><th>التقويم الذاتي لمدارس الطفولة المبكرة</th><th>رسالة الشكر</th></tr></thead>
-            <tbody><tr><td>المرجع</td><td>الدليل الإرشادي لنظام تقييم أداء شاغلي الوظائف التعليمية، وزارة التعليم (2025)</td><td>الدليل الإجرائي للتقويم المدرسي الذاتي لمدارس الطفولة المبكرة ورياض الأطفال، هيئة تقويم التعليم والتدريب (1447هـ/2025م)</td><td>عمل فردي في هذا المقرر، لمادة لغتي في الصف الثالث الابتدائي</td></tr><tr><td>وحدة التقويم</td><td>المعلمة فرداً في أدائها المهني</td><td>المدرسة مؤسسةً بمجالاتها المختلفة</td><td>الطالبة في مهمة كتابية محددة</td></tr><tr><td>البنية</td><td>19 عنصراً موزوناً: 10% لأداء الواجبات الوظيفية، و5% لكل عنصر من العناصر الثمانية عشر الأخرى</td><td>4 مجالات، و11 معياراً، و51 مؤشراً</td><td>6 معايير مشتقة من 3 نواتج تعلم</td></tr><tr><td>سلم التقدير</td><td>خماسي (1–5) بوصف سلوكي لكل مستوى في كل عنصر</td><td>أربعة مستويات للأداء المدرسي: التميز (90% فأعلى)، والتقدم، والانطلاق، والتهيئة (أقل من 50%)</td><td>رباعي: ممتاز، وجيد جداً، وجيد، وبحاجة إلى دعم</td></tr><tr><td>طريقة الحكم</td><td>يُضرب تقدير كل عنصر في وزنه، وتُجمع التقديرات الموزونة في تقدير عام من 5 (90–100%) إلى 1 (أقل من 60%)</td><td>متوسط أداء تستخلصه منصة تميز من أدوات متعددة</td><td>مجموع درجات المعايير من 24، ويُحوَّل إلى تقدير عام وإجراء مترتب</td></tr><tr><td>مصادر الأدلة</td><td>الملاحظة المباشرة، والمراجعة النصف سنوية، والتغذية الراجعة المستمرة</td><td>تحليل الوثائق، واستبانات الطفل والمعلم والأسرة، وملاحظة بيئة التعلم والبيئة المدرسية، والمقابلات</td><td>الرسالة المكتوبة، وقائمة التحقق في التقويم الذاتي وتقويم الأقران</td></tr><tr><td>من يُصدر الحكم</td><td>المدير المباشر، ويعتمده المدير المعتمد</td><td>فريق التقويم الذاتي: مدير المدرسة وثلاثة معلمين</td><td>المعلمة، بمشاركة الطالبة وزميلتها</td></tr><tr><td>نوع التقويم</td><td>ختامي في نهاية دورة الأداء، تسبقه مراجعة نصف سنوية بنائية</td><td>تشخيصي ذاتي يسبق التقويم الخارجي</td><td>بنائي في أثناء التعلم</td></tr><tr><td>ما يتبع الحكم</td><td>خطة التطوير الفردية (IDP) وفق نموذج 70-20-10</td><td>خطة تحسين تُرفع على منصة تميز وتُتابع</td><td>تغذية راجعة فورية، ثم إعادة كتابة</td></tr></tbody>
-          </table>
-        </div>
-        <h4 class="rb-h">ما ينفرد به كل سلم</h4>
-        <div class="learn">
-          <div><b>أداء المعلمة: تفريد الممارسة</b><p>الحد الفاصل بين المستويين الرابع والخامس في عناصر مثل «تقوّم تعلم المتعلمين وتتابع تقدمهم» و«إشراك الأسرة في خطط النمو والتعلم» هو الانتقال من المتابعة الجماعية إلى المتابعة الفردية لكل طفل. ويشترط النظام إرفاق المبررات الداعمة عند منح التقدير (5) أو (1).</p></div>
-          <div><b>التقويم الذاتي للمدرسة: تعدد الأصوات</b><p>يجمع الحكم من مصادر متعددة، ويُسمع فيه صوت الطفل نفسه باستبانة الوجوه التعبيرية ومقابلات الأطفال الجماعية. وينص الدليل على أن يُوضَّح للمعلم أن زيارة ملاحظة بيئة التعلم منفصلة عن تقويم أدائه الوظيفي؛ فلكل أداة غرضها.</p></div>
-          <div><b>رسالة الشكر: التعلم في أثناء حدوثه</b><p>يحوّل المعايير إلى قائمة تحقق تستخدمها الطالبة قبل التسليم، وتقوّم بها عمل زميلتها، فتصبح شريكة في الحكم على عملها وفي تحسينه.</p></div>
-        </div>
-        <h4 class="rb-h">ما أضافته لي المقارنة</h4>
-        <div class="learn">
-          <div><b>الصدق يبدأ من ملاءمة المرحلة</b><p>حين قارنت دليل الطفولة المبكرة بالدليل العام للتقويم المدرسي الذاتي (الإصدار الثاني 1444هـ)، وجدت التكييف واضحاً: معيار مستقل لحقوق الطفل وحمايته، ومؤشر للمهارات الحركية، وملاحظة بيئة التعلم بفترات البرنامج اليومي (اللقاء الصباحي، ومناطق التعلم، واللقاء الختامي)، ومقابلة الأسرة. فالأداة الصادقة تقيس ما يناسب خصائص المتعلمين ومرحلتهم.</p></div>
-          <div><b>تعدد المصادر يقوّي الحكم</b><p>يبني سلم المدرسة حكمه على وثائق واستبانات وملاحظات ومقابلات، بينما يستند سلم المعلمة أساساً إلى ملاحظة المدير المباشر. وفهمت من المقرر أن تنويع مصادر الأدلة يرفع ثبات الحكم ويقلل أثر التحيز.</p></div>
-          <div><b>الوزن رسالة</b><p>منح أداء الواجبات الوظيفية ضعف وزن كل عنصر آخر في نموذج المعلمة يعلن أولوية واضحة؛ فالأوزان النسبية تحمل رسالة السياسة إلى المقيَّم، كما يحمل جدول المواصفات أولويات المحتوى في الاختبار التحصيلي.</p></div>
-          <div><b>دليل واحد يخدم مستويين</b><p>يلتقي السلمان المهنيان عند ملف إنجاز الطفل: نموذج المعلمة يطلب توثيق تعلم كل طفل في ملفه، ودليل المدرسة يحلل عينة من ملفات إنجاز الأطفال. فالدليل الواحد حين يُصمَّم جيداً يخدم تقويم المعلمة وتقويم المدرسة معاً.</p></div>
-        </div>
-        <h4 class="rb-h">ما أضافه لي بناء روبرك رسالة الشكر</h4>
-        <div class="learn">
-          <div><b>المعايير تُشتق من نواتج التعلم</b><p>بنيت كل معيار على ناتج تعلم محدد، ووثّقت العلاقة بينهما في مصفوفة؛ فصار لكل درجة معنى يمكن تفسيره.</p></div>
-          <div><b>مستويات متدرجة ومتوازية</b><p>وصفت كل مستوى بمؤشرات يمكن عدّها، مثل عدد عناصر الرسالة وعدد الأخطاء، فتقل مساحة الاجتهاد بين المقدّرين.</p></div>
-          <div><b>توضيحات تضبط التقدير</b><p>أضفت قواعد توحّد الحكم، منها احتساب الخطأ المتكرر مرة واحدة، وإعطاء المستوى الأدنى عند التردد مع ذكر سببه في التغذية الراجعة.</p></div>
-          <div><b>الروبرك أداة تعلم</b><p>حوّلت المعايير إلى قائمة تحقق تستخدمها الطالبة في تقويم عملها وعمل زميلتها، وإلى عبارات تغذية راجعة جاهزة، ثم إعادة كتابة.</p></div>
-        </div>
-        <div class="sw">
-          <div><b>ما خرجت به</b><span>لكل مستوى من مستويات التقويم سلمه وسؤاله: سلم المعلمة يسأل عن جودة الممارسة وتفريدها، وسلم المدرسة يسأل عن جودة البيئة بأصوات متعددة، وسلم الطالبة يسأل عن التعلم في أثناء حدوثه. وحين تشترك السلالم في دليل واحد، مثل ملف إنجاز الطفل، تتكامل الصورة من الفصل إلى المؤسسة.</span></div>
-          <div><b>ما سأطبقه</b><span>أن أقترح عند مراجعة نموذج تقييم أداء المعلمة أن يصبح التقييم الذاتي، الذي يُسجَّل اليوم رأياً خارج احتساب الدرجة، حواراً منظماً مع المدير المباشر قبل جلسة التقييم، يستند إلى ملف الإنجاز وقائمة تحقق مشتقة من سلم التقدير، كما فعلت في روبرك رسالة الشكر.</span></div>
-        </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="rp-exams" aria-labelledby="rt-exams" hidden>
-    <article class="glass refl-card">
-      <div class="refl-mark" aria-hidden="true">
-        <span class="w1">أن يَعرِف</span>
-        <span class="arrow">≠</span>
-        <span class="w2">أن يُعرِّف</span>
-      </div>
-      <div class="refl-body">
-        <h3>حين كنتُ أنا المختبَرة</h3>
-        <p>ذاكرت للاختبار القصير الأول بحماس؛ فمادة المقرر مارستها في عملي قبل أن أدرسها، ولذلك لم تكن صعبة عليّ. ومع ذلك لم أوفَّق في بعض أسئلته، فوقفت مع نفسي أتأمل الأسباب: ربما التشتت، أو الرغبة في إنهاء الاختبار، وكثيراً ما كنت أبحث عن الإجابة الأصعب وأتوقعها، بينما الإجابة السهلة الواضحة أمامي.</p>
-        <p>وأكثر ما استوقفني في هذا الاختبار سؤال ورد فيه هدف بصيغة «أن يعرف الطالب...» دون شدة على الراء، فقرأته «أن يَعرِف» من المعرفة، وأجبت بأنه هدف لا يقاس، بينما المقصود «أن يُعرِّف» من التعريف، وهو فعل سلوكي قابل للقياس. استوقفني هذا الخطأ طويلاً، وعلّمني ما لم أكن لأتعلمه من موقع المصممة؛ فقد عشت من موقع المختبَرة ما كنا نتحقق منه ونحن نحكّم اختبارنا، وهو خلو الفقرات من الغموض. حرف واحد غاب ضبطه فغيّر معنى السؤال، فقاست الفقرة قراءتي لها بدل أن تقيس معرفتي.</p>
-        <div class="sw">
-          <div><b>ما أحمله إلى الميدان</b><span>أن أضبط بالشكل كل كلمة يتغير معناها بغيابه حين أصوغ أداة تقييم.</span></div>
-          <div><b>ما أحمله إلى قاعة الاختبار</b><span>أن أقرأ السؤال كما هو مكتوب، وأثق بالإجابة الواضحة حين تكون أمامي.</span></div>
-        </div>
-      </div>
-    </article>
-    <article class="glass refl-card refl-2">
-      <div class="refl-mark mark-hall" aria-hidden="true">
-        <span class="hall-n">3</span>
-        <span class="hall-l">شُعب</span>
-        <span class="hall-x">في قاعة واحدة</span>
-      </div>
-      <div class="refl-body">
-        <h3>حين يصبح المكان جزءاً من الاختبار</h3>
-        <p>كان الاختبار الفصلي تجربة مختلفة؛ فقد كانت القاعة في مكان جديد علينا، وقضينا وقتاً في البحث عنها، ثم دخلنا قاعة كبيرة جداً جمعت ثلاث شعب في وقت واحد، فبدأت أشعر بشيء من التوتر قبل أن أتسلم الورقة.</p>
-        <p>وفي أثناء ذلك بادرت إحدى الطالبات بتوزيع أقلام الرصاص، فظننّا أن مبادرتها بطلب من الدكتورة، ثم سمعنا التنبيه بعدم استخدام قلم الرصاص، فاختلط علينا الأمر. وطُلب منا بعد ذلك أن نقف بحيث يكون كتف كل طالبة أمام كتف زميلتها. وأتفهم أن إجراءات الضبط ضرورة تنظيمية حين تجتمع ثلاث شعب في قاعة واحدة، وإن كانت الأمانة في الاختبار عندي قناعة شخصية قبل أن تكون التزاماً بالتعليمات؛ فمن يغش في هذه المرحلة لا يخسر إلا نفسه، في دينه ودنياه.</p>
-        <p>كان الاختبار في مجمله سهلاً، لكنني حين خرجت وراجعت إجاباتي اكتشفت أخطاء تمنيت لو تداركتها قبل التسليم. وعشت في هذه التجربة ما درسناه نظرياً: أن ظروف تطبيق الاختبار، من المكان ووضوح التعليمات ومستوى التوتر، تؤثر في أداء المختبَر، فتصبح مصدراً للخطأ في القياس لا علاقة له بما يعرفه فعلاً. وتذكرت أننا في اختبارنا التحصيلي كتبنا تعليمات للمعلمة، منها أن تقرأ التعليمات بصوت واضح وتتأكد من فهمها قبل البدء؛ فعشت هنا من موقع المختبَرة قيمة هذه التعليمات.</p>
-        <div class="sw">
-          <div><b>ما أحمله إلى الميدان</b><span>أن تُهيّأ بيئة الاختبار، وتُعلن تعليماته كاملة قبل البدء، وتتناسب إجراءاته مع طبيعة المتعلمين ومرحلتهم.</span></div>
-          <div><b>ما أحمله إلى قاعة الاختبار</b><span>أن أهدأ قبل البدء مهما كانت الظروف، وأن أراجع إجاباتي داخل القاعة قبل التسليم.</span></div>
-        </div>
-      </div>
-    </article>
-    </div>
-
-    <div class="panel" role="tabpanel" id="rp-final" aria-labelledby="rt-final" hidden>
-    <article class="glass final">
-      <div class="final-open">
-        <span class="final-tag">التأمل الختامي</span>
-        <h3>لماذا بدأت، وماذا تغيّر</h3>
-        <p>التحقت بالماجستير المهني في تصميم التعليم والتكنولوجيا لأدعم مسيرتي المهنية، وأواكب مستحدثات العصر في التعليم. وكان لحصولي على رخصة المصمم التعليمي المعتمد، ومروري بتجربة برنامج المصمم التعليمي، أثرٌ كبير في هذا القرار؛ فقد أحببت هذا المجال، وأردت أن أتعمق فيه، وأن أحصل على مؤهل يدعمني في عملي ويعزز مهاراتي. وجاء مقرر تقييم وتقويم التعلم ليضيف إلى خبرتي الميدانية في بناء أدوات التقييم إطاراً علمياً يفسّرها ويقوّمها.</p>
-      </div>
-
-      <h4 class="final-h">ثلاثة تحولات في نظرتي إلى التقييم</h4>
-      <div class="shifts">
-        <div class="shift s1"><b>01</b><h5>التقييم الواقعي هو التقييم الناجح</h5><p>أصبحت أكثر يقيناً بأن التقييم لا بد أن يكون واقعياً وحقيقياً، ومرتبطاً ارتباطاً قوياً بالمهمة الأدائية؛ فالتقييم المنفصل عن المهمة يواجه التحديات وينتهي إلى الإخفاق، مهما أُحكم بناؤه.</p></div>
-        <div class="shift s2"><b>02</b><h5>التجربة أصدق موجّه للأداة</h5><p>تجربة الأداة واستخراج معاملي الصدق والثبات أصدق موجّه لتطويرها، ويجب أن يسبقا تعميمها واعتمادها، فنكتشف الأخطاء مبكراً ونوفّر جهد معالجتها لاحقاً.</p></div>
-        <div class="shift s3"><b>03</b><h5>تنوع الفريق قوة</h5><p>العمل الجماعي ناجح وكفء متى أُحسن تنظيمه، وقد استمتعت بالعمل مع زميلاتي في إعداد الاختبار، خاصة أننا من تخصصات متنوعة، خدم تنوعها نجاح التجربة وأضفى عليها جمالها.</p></div>
-      </div>
-
-      <h4 class="final-h">من القاعة إلى الميدان</h4>
-      <div class="field">
-        <div class="field-text">
-          <p>انتقل أثر المقرر إلى عملي مباشرة؛ إذ شاركت في إعداد روبرك المفاضلة بين المدارس الأهلية لاستحقاق الإعانة السنوية من الوزارة. وأعانني المقرر على فهم أسس بناء الروبرك: تحديد معايير المفاضلة بوضوح، وتدرّج مستويات الأداء، وصياغة واصفات أداء قابلة للملاحظة والقياس لكل مستوى، وتحديد الأوزان النسبية للمعايير بحسب أهميتها.</p>
-          <p>وأدركت أن عدالة المفاضلة لا تكتمل بجودة المعايير وحدها؛ فهي تحتاج أيضاً إلى ثبات التقدير بين المقدّرين، واستناد كل درجة إلى شواهد موثقة، ووضوح المعايير لدى المدارس قبل التقدم، فتتقلص مساحة الاجتهاد الذاتي، وتتحقق الموضوعية والشفافية.</p>
-        </div>
-        <div class="rubric-viz" aria-hidden="true">
-          <div class="rv-head"><span>المعيار</span><span>مستويات الأداء</span></div>
-          <div class="rv-row"><span class="rv-c">المعيار الأول<small>الوزن النسبي</small></span><span class="rv-l l1"></span><span class="rv-l l2"></span><span class="rv-l l3"></span><span class="rv-l l4"></span></div>
-          <div class="rv-row"><span class="rv-c">المعيار الثاني<small>الوزن النسبي</small></span><span class="rv-l l1"></span><span class="rv-l l2"></span><span class="rv-l l3"></span><span class="rv-l l4"></span></div>
-          <div class="rv-row"><span class="rv-c">المعيار الثالث<small>الوزن النسبي</small></span><span class="rv-l l1"></span><span class="rv-l l2"></span><span class="rv-l l3"></span><span class="rv-l l4"></span></div>
-          <div class="rv-tags"><span>واصفات الأداء</span><span>الشواهد</span><span>ثبات المقدّرين</span></div>
-        </div>
-      </div>
-
-      <h4 class="final-h">مدى تحقق نواتج تعلم المقرر</h4>
-      <div class="tbl-wrap">
-        <table class="map">
-          <thead><tr><th>ناتج تعلم المقرر</th><th>ما حققته</th></tr></thead>
-          <tbody>
-            <tr><td><span class="n bg-mint">1</span>التمييز بين المفاهيم والأنواع والخصائص</td><td>تعمّق فهمي للفروق بين القياس والتقييم والتقويم، وبين أنواع التقويم وأغراضه، ووظفت تصنيف بلوم في بناء الأهداف والفقرات.</td></tr>
-            <tr><td><span class="n bg-sky">2</span>شرح أساليب التقويم وتوظيفها</td><td>وظفت الاختبار الإلكتروني، وتقويم الأداء بسلم تقدير تحليلي، والتقويم الذاتي وتقويم الأقران في تقويم بنائي يدعم التعلم.</td></tr>
-            <tr><td><span class="n bg-lilac">3</span>تصميم أدوات تقييم بناءً على التغذية الراجعة وبيانات التعلم</td><td>صممت مع زميلاتي اختباراً تحصيلياً عُدّل في ضوء التحكيم ونتائج التجربة، وصممت منفردةً سلم تقدير لكتابة رسالة شكر.</td></tr>
-            <tr><td><span class="n bg-peach">4</span>الالتزام بالقواعد والمسؤوليات المهنية</td><td>قدّمت ملاحظاتي على عمل مجموعتي مستندة إلى أدلة محددة، والتزمت بالإفصاح عن حدود العينة، وبالمحافظة على سرية أعمال الأقران.</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h4 class="final-h">ما أحمله معي بعد المقرر</h4>
-      <ul class="next">
-        <li><i class="bg-mint"></i>أن تمر كل أداة أعدها بمرحلة تجريب، ولو على عينة صغيرة، قبل اعتمادها.</li>
-        <li><i class="bg-lilac"></i>أن أضبط بالشكل كل كلمة يتغير معناها بغيابه حين أصوغ أداة تقييم.</li>
-        <li><i class="bg-peach"></i>أن أربط كل أداة تقييم بمهمة أدائية حقيقية من واقع المتعلم.</li>
-      </ul>
-
-      <div class="goal-next">
-        <span class="final-tag">ما أطمح إلى تطويره</span>
-        <h5>رقمنة التقييم</h5>
-        <p>أن أتقن تحويل مهارات التقييم التي اكتسبتها في هذا المقرر إلى ممارسات رقمية سهلة وواضحة وموضوعية: أدوات إلكترونية تُبنى على معايير معلنة، وتُحسب نتائجها آلياً، وتُوثَّق شواهدها رقمياً، بما يعزز شفافية التقييم وموضوعيته.</p>
-      </div>
-    </article>
-    </div>
-  </div>
-</section>
+</main>
 
 <div class="lightbox" id="lb" hidden>
   <button class="lb-close" id="lbClose" aria-label="إغلاق">×</button>
   <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
 </div>
-
-<section id="thanks" class="block">
-  <div class="wrap">
-    <article class="glass thanks">
-      <div class="th-glow" aria-hidden="true"></div>
-      <span class="final-tag">شكر وامتنان</span>
-      <h2>إلى أستاذتي أ.د. ريم عبدالله المعيذر</h2>
-      <p>تعلّمت في هذا المقرر من أسلوبكِ بقدر ما تعلّمت من محتواه. فحين نقلت إليكِ ملاحظتي عن الغموض في صياغة أحد أسئلة الاختبار، استقبلتِها بصدر رحب، واستجبتِ لها، وشكرتِني عليها؛ فرأيت أمامي ما ندرسه عن التقويم واقعاً حياً: أن التغذية الراجعة طريقٌ في الاتجاهين، وأن الأستاذ الذي يُصغي لطلابه يعلّمهم التقويم بالقدوة قبل المحاضرة.</p>
-      <p>وكنا نصل إلى المحاضرة بعد يوم عمل طويل، فنجد منكِ تقديراً لتعبنا، وذوقاً في التعامل يخفف عنا عناء اليوم، ويجعلنا نُقبل على التعلم برغبة.</p>
-      <p>هذا الملف، بما فيه من أعمال وتأملات، رسالة امتنان أيضاً، أعبّر بها عن الصورة التي أراكِ بها: أستاذة تجمع بين رصانة العلم وجمال الإنسانية.</p>
-      <div class="th-sign">مع خالص التقدير والامتنان</div>
-      <button class="gift" id="giftBtn" type="button">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><circle cx="7.2" cy="10.5" r="3"/><circle cx="16.8" cy="10.5" r="3"/><circle cx="9" cy="15.5" r="3"/><circle cx="15" cy="15.5" r="3"/><circle class="c" cx="12" cy="11.6" r="2"/></svg>
-        <span>انثري الجوري وزهر الكرز</span>
-      </button>
-      <canvas class="th-canvas" id="thCanvas" aria-hidden="true"></canvas>
-    </article>
-  </div>
-</section>
-
-<section id="criteria" class="block">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="no">08 · دليل الملف</div><h2>كيف يحقق الملف معايير التقييم</h2></div>
-      <p>بُني الملف وفق معايير تقييم ملف الإنجاز المعتمدة في المقرر: ملف الإنجاز (30 درجة)، والمسؤولية المهنية في التقييم والتقويم (10 درجات). انقري أي معيار للانتقال إلى شواهده.</p>
-    </div>
-    <div class="criteria">
-      <a class="glass crit" href="#works"><span class="k">6 درجات</span><h3>اختيار الأعمال والشواهد</h3><p>ثلاثة أعمال من المقرر متنوعة: اختبار تحصيلي، ومشاركة في منتدى النقاش، وسلم تقدير تحليلي، ولكل عمل ارتباطه المعلن بنواتج التعلم.</p></a>
-      <a class="glass crit" href="#works"><span class="k">6 درجات</span><h3>الوصف والتفسير للأعمال والشواهد</h3><p>لكل عمل وصف لسياقه وأهميته، وربط بالمفاهيم والنماذج التي تناولها المقرر، وجدول يوضح ما يعكسه من تعلم.</p></a>
-      <a class="glass crit" href="#home"><span class="k">6 درجات</span><h3>التنظيم والإخراج التقني</h3><p>تسلسل منطقي للأقسام، وقائمة تنقل ثابتة، وتصميم موحد بعناوين رئيسة وفرعية متمايزة الأحجام.</p></a>
-      <a class="glass crit" href="#reflection"><span class="k">6 درجات</span><h3>التأمل الختامي والنمو العلمي والمهني</h3><p>تأمل لكل محاضرة من المحاضرات العشر، وتأمل ختامي يربط نواتج التعلم بالأعمال، ويحدد أهداف التعلم المستمر.</p></a>
-      <a class="glass crit" href="#reflection" data-rtab="rt-lec"><span class="k">6 درجات</span><h3>الكتابة الأكاديمية والتوثيق</h3><p>لغة أكاديمية مراجعة، وتوثيق لمراجع كل محاضرة ولمصادر الشواهد.</p></a>
-      <a class="glass crit" href="#practice"><span class="k">10 درجات</span><h3>المسؤولية المهنية في التقييم والتقويم</h3><p>قسم مستقل لأدلة الممارسة المهنية: التقييم الذاتي، وتقويم الأقران، والتغذية الراجعة، وتطوير الأداة، وتعليق تأملي.</p></a>
-    </div>
-  </div>
-</section>
-</main>
 
 <footer>
   <div class="wrap">
@@ -1559,17 +715,12 @@ footer .bar{height:4px;max-width:240px;margin:0 auto 18px;border-radius:4px;back
   draw();
 
   // إبراز القسم الحالي في القائمة
-  var links=[].slice.call(document.querySelectorAll('nav ul a'));
-  function mark(){
-    var y=scrollY+120,cur=null;
-    links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s&&s.offsetTop<=y)cur=a});
-    links.forEach(function(a){a.classList.toggle('on',a===cur)});
-  }
-  addEventListener('scroll',mark,{passive:true});mark();
+  // القسم الحالي يُبرز في القائمة من خلال الصفحة نفسها
 
 
   // الزهرة التفاعلية في الواجهة
   var sats=[].slice.call(document.querySelectorAll('#bloom .pt')),nuT=document.getElementById('nuT'),nuD=document.getElementById('nuD'),nuc=document.getElementById('nucleus');
+  if(!nuT){nuT=document.createElement('b');nuD=document.createElement('span');nuc=document.createElement('div')}
   var defT=nuT.textContent,defD=nuD.textContent,active=null;
   function show(el){active=el;sats.forEach(function(o){o.classList.toggle('on',o===el)});nuT.textContent=el.getAttribute('data-t');nuD.textContent=el.getAttribute('data-d');nuc.classList.add('pulse');setTimeout(function(){nuc.classList.remove('pulse')},300);if(window.chirp)chirp()}
   function hide(){active=null;sats.forEach(function(o){o.classList.remove('on')});nuT.textContent=defT;nuD.textContent=defD}
@@ -1797,7 +948,10 @@ footer .bar{height:4px;max-width:240px;margin:0 auto 18px;border-radius:4px;back
     }catch(e){sLbl.textContent='الأصوات غير مدعومة في هذا المتصفح'}
   }
   sBtn.addEventListener('click',function(){setSound(!on)});
-  document.getElementById('startBtn').addEventListener('click',function(){
+  // تذكّر اختيار الصوت بين الصفحات: يعود عند أول نقرة في الصفحة الجديدة
+  var _setS=setSound;setSound=function(v){_setS(v);try{sessionStorage.setItem('snd',v?'1':'0')}catch(e){}};
+  try{if(sessionStorage.getItem('snd')==='1'){sLbl.textContent='انقري في أي مكان لمتابعة أصوات الطبيعة';document.addEventListener('pointerdown',function f(e){document.removeEventListener('pointerdown',f,true);if(!on&&!sBtn.contains(e.target))setSound(true)},true)}}catch(e){}
+  var stBtn=document.getElementById('startBtn');if(stBtn)stBtn.addEventListener('click',function(){
     setSound(true);if(window.petalScene)petalScene(5000);
     sats.forEach(function(el,i){setTimeout(function(){show(el)},i*380)});
     setTimeout(function(){hide();document.getElementById('why').scrollIntoView({behavior:reduce?'auto':'smooth'})},sats.length*380+900);
@@ -1833,11 +987,15 @@ footer .bar{height:4px;max-width:240px;margin:0 auto 18px;border-radius:4px;back
     }).catch(function(){});
   })();
 
+  // فتح تبويب محدد عند الوصول من صفحة أخرى، مثل reflection.html#rt-works
+  (function(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var t=document.getElementById(h);
+    if(t&&t.getAttribute('role')==='tab'){t.click();setTimeout(function(){var sct=t.closest('section');if(sct)sct.scrollIntoView()},60)}})();
+
   // روابط تفتح تبويباً محدداً في قسم تأملاتي
   [].slice.call(document.querySelectorAll('[data-rtab]')).forEach(function(a){a.addEventListener('click',function(){var t=document.getElementById(a.getAttribute('data-rtab'));if(t)t.click()})});
 
   // مراحل البناء
-  var steps=[].slice.call(document.querySelectorAll('.step')),det=document.getElementById('stepDetail');
+  var steps=[].slice.call(document.querySelectorAll('.step')),det=document.getElementById('stepDetail')||document.createElement('i');
   steps.forEach(function(s,i){if(i===0)s.classList.add('on');s.addEventListener('click',function(){
     steps.forEach(function(o){o.classList.toggle('on',o===s)});det.textContent=s.getAttribute('data-d');
   })});
@@ -1846,7 +1004,7 @@ footer .bar{height:4px;max-width:240px;margin:0 auto 18px;border-radius:4px;back
   [].slice.call(document.querySelectorAll('.flip')).forEach(function(f){f.addEventListener('click',function(){f.classList.toggle('on')})});
 
   // دائرة المراحل
-  var nodes=[].slice.call(document.querySelectorAll('#cycle .node')),cyT=document.getElementById('cyT'),cyD=document.getElementById('cyD');
+  var nodes=[].slice.call(document.querySelectorAll('#cycle .node')),cyT=document.getElementById('cyT')||document.createElement('i'),cyD=document.getElementById('cyD')||document.createElement('i');
   nodes.forEach(function(n,i){
     var a=(-90+i*60)*Math.PI/180; // تبدأ من الأعلى وتدور مع عقارب الساعة
     n.style.left=(50+40*Math.cos(a))+'%';n.style.top=(50+40*Math.sin(a))+'%';
